@@ -13,7 +13,7 @@ Este archivo centraliza todos los entregables y artefactos del proyecto, organiz
 
 ---
 
-## (Iteración 1)
+## Iteración 1
 
 * [APK listo para instalar]()
 
@@ -37,10 +37,10 @@ Este archivo centraliza todos los entregables y artefactos del proyecto, organiz
 
 ---
 
-## (Iteración 2)
+## Iteración 2
 
 * [APK listo para instalar]()
-* **5 historias de usuario implementadas**
+* 5 historias de usuario implementadas
     * [Diseño arquitectónico]()
     * [Estrategia de pruebas]()
     * **Artefactos de prueba**
@@ -53,7 +53,7 @@ Este archivo centraliza todos los entregables y artefactos del proyecto, organiz
 
 ---
 
-## (Iteración 3)
+## Iteración 3
 
 * [APK listo para instalar]()
 * **8 historias de usuario implementadas**
