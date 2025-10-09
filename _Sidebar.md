@@ -25,7 +25,7 @@ Este archivo centraliza todos los entregables y artefactos del proyecto, organiz
     * [Wiki]()
     * [GitFlow]()
 
-* # historias de usuario implementadas
+* No historias de usuario implementadas
     * [Diseño arquitectónico]()
     * [Estrategia de pruebas]()
     * **Artefactos de prueba**
