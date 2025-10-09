@@ -1,0 +1,70 @@
+# Entregables Proyecto ISM
+
+Este archivo centraliza todos los entregables y artefactos del proyecto, organizados por fase e iteración.
+
+---
+
+## Inception
+
+* **Repositorio**
+    * [Backlog / Planeación]()
+    * [Diseño UX/UI]()
+    * [Retrospectiva]()
+
+---
+
+## (Iteración 1)
+
+* [APK listo para instalar]()
+
+* **Repositorio**
+    * [README]()
+    * [Tablero]()
+    * [Labels y milestones]()
+    * [Issues]()
+    * [Wiki]()
+    * [GitFlow]()
+
+* # historias de usuario implementadas
+    * [Diseño arquitectónico]()
+    * [Estrategia de pruebas]()
+    * **Artefactos de prueba**
+        * [Inventario]()
+        * [Script / Casos de prueba en Espresso]()
+        * [Reportes de defectos]()
+    * [Código de la app con las historias de usuario seleccionadas]()
+* **Retrospectiva**
+
+---
+
+## (Iteración 2)
+
+* [APK listo para instalar]()
+* **5 historias de usuario implementadas**
+    * [Diseño arquitectónico]()
+    * [Estrategia de pruebas]()
+    * **Artefactos de prueba**
+        * [Inventario]()
+        * [Script / Casos de prueba en Espresso]()
+        * [Reportes de defectos]()
+        * [Análisis de desempeño]()
+    * [Código de la app con las historias de usuario seleccionadas]()
+* **Retrospectiva**
+
+---
+
+## (Iteración 3)
+
+* [APK listo para instalar]()
+* **8 historias de usuario implementadas**
+    * [Diseño arquitectónico]()
+    * [Estrategia de pruebas]()
+    * **Artefactos de prueba**)
+        * [Inventario]()
+        * [Script / Casos de prueba en Espresso]()
+        * [Pruebas de reconocimiento aleatorias y de exploración sistemática]()
+        * [Revisión de accesibilidad]()
+        * [Reportes de defectos]()
+        * [Análisis de desempeño]()
+    * [Código de la app con las 8 historias de usuario]()
+* **Retrospectiva**
