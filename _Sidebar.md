@@ -7,7 +7,7 @@ Este archivo centraliza todos los entregables y artefactos del proyecto, organiz
 ## Inception
 
 * **Repositorio**
-    * [Backlog / Planeación]()
+    * [Backlog / Planeación](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Inception#backlog)
     * [Diseño UX/UI]()
     * [Retrospectiva]()
 
