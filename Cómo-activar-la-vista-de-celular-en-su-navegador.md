@@ -1,5 +1,7 @@
 # Cómo Habilitar la Vista Móvil en Navegadores (Chrome y Firefox)
 
+Nota: Si tiene problemas para visualizar todo el prototipo le recomendamos en este modo visualizarlo al 75% de zoom
+
 Esta guía explica cómo simular la vista de un dispositivo móvil en los navegadores de escritorio Google Chrome y Mozilla Firefox. Esto es útil para previsualizar y mostrar cómo se ve un sitio web en una pantalla pequeña.
 
 ---
