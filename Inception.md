@@ -17,7 +17,7 @@ Estas tareas deben completarse antes de iniciar el desarrollo de las historias d
 - [ ] **T-09 [Modelo]:** Definir la interfaz base para estandarizar los datos que se mostraran en las vistas de las listas.
 
 ---
-### **HU01: Consultar catálogo de álbumes**
+### **HU01: Consultar catálogo de álbumes** [HU base]
 
 | Asignado a | Estimación |
 | :--- | :--- |
