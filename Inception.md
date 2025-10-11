@@ -37,7 +37,7 @@ Estas tareas deben completarse antes de iniciar el desarrollo de las historias d
 
 | Asignado a | Estimación |
 | :--- | :--- |
-| `[Nombre]` | `[Puntos]` |
+| `Martin Ricardo Romero Ortiz` | `3` |
 
 > Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él.
 
@@ -54,7 +54,7 @@ Estas tareas deben completarse antes de iniciar el desarrollo de las historias d
 
 | Asignado a | Estimación |
 | :--- | :--- |
-| `[Nombre]` | `[Puntos]` |
+| `Alex Mauricio Rodriguez Sanchez` | `3` |
 
 > Como usuario visitante quiero ver el listado de artistas para escoger lo que más me interesan.
 
@@ -70,7 +70,7 @@ Estas tareas deben completarse antes de iniciar el desarrollo de las historias d
 
 | Asignado a | Estimación |
 | :--- | :--- |
-| `[Nombre]` | `[Puntos]` |
+| `Angel Tejedor` | `3` |
 
 > Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él.
 
