@@ -4,7 +4,11 @@ Estas tareas deben completarse antes de iniciar el desarrollo de las historias d
 
 | Asignado a | Estimación |
 | :--- | :--- |
-| `[Nombre]` | `[Puntos]` |
+|  Angel Tejedor | N/A |
+| Mauricio Rodriguez | N/A |
+| Juan Acevedo | N/A |
+| Martin Romero | N/A |
+
 
 - [ ] **T-01 [Proyecto]:** Crear el proyecto en Android Studio con soporte para Jetpack Compose.
 - [ ] **T-02 [Dependencias]:** Configurar `build.gradle` con las librerías a usar.
