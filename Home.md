@@ -40,7 +40,7 @@ Encuentros de Desarrollo 3 veces a la semana	|Miércoles, Jueves, Sábado (Hora 
 
 2. Lugar y Formato de las Reuniones
 
-|--------|--------||--------|
+|--------|--------|
 |Lugar	|Virtual y Remoto. | Usaremos una herramienta de videoconferencia consistente: Microsoft Teams.|
 |Forma de Convocatoria	|Se enviará una invitación de calendario recurrente a todos los miembros, incluyendo el enlace de acceso.|
 |Norma de Asistencia	|Comunicación Proactiva: Si no puedes asistir a una reunión, debes avisar al equipo con la máxima antelación (Acuerdo #3) y revisar las notas inmediatamente.|
