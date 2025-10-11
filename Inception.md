@@ -132,7 +132,7 @@ Estas tareas deben completarse antes de iniciar el desarrollo de las historias d
 - [ ] **[Navegación]** Añadir navegación del detalle de Album a la pantalla de creación de Album.
 
 ---
-### **HU08: Agregar un álbum a un artista**
+### **HU15: Agregar un álbum a un artista**
 
 | Asignado a | Estimación |
 | :--- | :--- |
