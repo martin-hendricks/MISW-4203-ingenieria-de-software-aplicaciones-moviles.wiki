@@ -32,6 +32,7 @@ Adoptaremos un marco de trabajo iterativo con ciclos de Sprints (que definiremos
 Nuestro ciclo semanal estará anclado en la sincronización, el desarrollo y la revisión.
 
 | Reunión	Frecuencia	| Días y Hora Sugeridos	 | Duración Máx. |	Objetivo / Práctica DAD |
+|--------|--------|--------|--------|
 Sincronización Semanal (Sync) |
 | 1 vez a la semana |	Lunes, 6:00 PM (Hora de inicio del ciclo) |	30 min	Establecer el objetivo del ciclo, planificar el trabajo y aplicar la Contabilidad de la Innovación (medir el progreso). |
 Encuentros de Desarrollo |
