@@ -54,7 +54,7 @@ Estas tareas deben completarse antes de iniciar el desarrollo de las historias d
 
 | Asignado a | Estimación |
 | :--- | :--- |
-| `Alex Mauricio Rodriguez Sanchez` | `3` |
+| `Angel Tejedor` | `3` |
 
 > Como usuario visitante quiero ver el listado de artistas para escoger lo que más me interesan.
 
@@ -70,7 +70,7 @@ Estas tareas deben completarse antes de iniciar el desarrollo de las historias d
 
 | Asignado a | Estimación |
 | :--- | :--- |
-| `Angel Tejedor` | `3` |
+| `Alex Mauricio Rodriguez Sanchez` | `3` |
 
 > Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él.
 
@@ -87,7 +87,7 @@ Estas tareas deben completarse antes de iniciar el desarrollo de las historias d
 
 | Asignado a | Estimación |
 | :--- | :--- |
-| `[Nombre]` | `[Puntos]` |
+| `Juan Camilo Acevedo Ospina` | `2` |
 
 > Como usuario visitante quiero ver el listado de coleccionistas para seleccionar el que más me interese.
 
@@ -103,7 +103,7 @@ Estas tareas deben completarse antes de iniciar el desarrollo de las historias d
 
 | Asignado a | Estimación |
 | :--- | :--- |
-| `[Nombre]` | `[Puntos]` |
+| `Martin Ricardo Romero Ortiz` | `2` |
 
 > Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales.
 
@@ -120,7 +120,7 @@ Estas tareas deben completarse antes de iniciar el desarrollo de las historias d
 
 | Asignado a | Estimación |
 | :--- | :--- |
-| `[Nombre]` | `[Puntos]` |
+| `Angel Tejedor` | `3` |
 
 > Como coleccionista quiero agregar un álbum al listado.
 
@@ -136,7 +136,7 @@ Estas tareas deben completarse antes de iniciar el desarrollo de las historias d
 
 | Asignado a | Estimación |
 | :--- | :--- |
-| `[Nombre]` | `[Puntos]` |
+| `Alex Mauricio Rodriguez Sanchez` | `3` |
 
 > Como coleccionista quiero agregar un álbum a un artista para actualizar su información.
 
