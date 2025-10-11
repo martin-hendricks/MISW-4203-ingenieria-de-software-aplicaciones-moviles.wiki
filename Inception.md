@@ -153,6 +153,7 @@ Estas tareas deben completarse antes de iniciar el desarrollo de las historias d
 
 ## Diseño UX/UI
 
+[Link UI](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Dise%C3%B1o-UI-UX)
 
 
 ## Retrospectiva
