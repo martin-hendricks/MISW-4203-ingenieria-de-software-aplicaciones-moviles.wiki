@@ -21,7 +21,7 @@ Estas tareas deben completarse antes de iniciar el desarrollo de las historias d
 
 | Asignado a | Estimación |
 | :--- | :--- |
-| `[Nombre]` | `[Puntos]` |
+| @jcacevedoo1 | `[3]` |
 
 > Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan.
 
