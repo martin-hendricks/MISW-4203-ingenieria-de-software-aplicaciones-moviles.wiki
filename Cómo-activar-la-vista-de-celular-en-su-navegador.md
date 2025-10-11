@@ -17,8 +17,6 @@ Esta guía explica cómo simular la vista de un dispositivo móvil en los navega
 * Puedes cambiar la orientación de vertical a horizontal.
 * Seleccionando `Responsive`, puedes arrastrar los bordes para ajustar el tamaño de la pantalla manualmente.
 
-![Imagen del ícono de dispositivo en Chrome](https://i.imgur.com/8UPdEVk.png)
-
 ---
 
 ## Mozilla Firefox (Usando la Vista de Diseño Adaptable)
@@ -33,7 +31,3 @@ Esta guía explica cómo simular la vista de un dispositivo móvil en los navega
 **Opciones adicionales:**
 * Utiliza el menú desplegable en la parte superior para elegir entre diferentes tamaños de pantalla o dispositivos preconfigurados.
 * Haz clic en el ícono de rotación para cambiar entre la vista vertical y horizontal.
-
-![Imagen del ícono de diseño adaptable en Firefox](https://i.imgur.com/k2gC1Zk.png)
-
-Con estos pasos, podrás mostrar cualquier sitio web de una manera más amigable y accesible para usuarios que lo verían principalmente en un celular.
