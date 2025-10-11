@@ -148,8 +148,7 @@ Estas tareas deben completarse antes de iniciar el desarrollo de las historias d
 - [ ] **[UI]** Mostrar `Snackbar` con el resultado de la operación.
 
 ## Diseño UX/UI
-- [MockUp](https://www.figma.com/design/Ffc2h1mWbbNhoygMpeteQS/Vinilos-App?node-id=0-1&t=d7l2m7laNWqMJpnl-1)
-- [Prototipo navegable](https://www.figma.com/design/Ffc2h1mWbbNhoygMpeteQS/Vinilos-App?node-id=0-1&t=d7l2m7laNWqMJpnl-1)
+
 
 
 ## Retrospectiva
