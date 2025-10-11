@@ -33,7 +33,7 @@ Nuestro ciclo semanal estará anclado en la sincronización, el desarrollo y la 
 
 | Reunión	Frecuencia	| Días y Hora Sugeridos	 | Duración Máx. |	Objetivo / Práctica DAD |
 |--------|--------|--------|--------|
-Sincronización Semanal (Sync) | 1 vez a la semana |	Lunes, 7:00 PM (Hora de inicio del ciclo) |	30 min	Establecer el objetivo del ciclo, planificar el trabajo y aplicar la Contabilidad de la Innovación (medir el progreso). |
-Encuentros de Desarrollo |	3 veces a la semana	|Miércoles, Jueves, Sábado (Hora flexible a definir por el equipo)|	60 min	Revisar el progreso de las tareas, resolver bloqueantes técnicos y realizar Programación en Parejas (Pair Programming) o Revisión de Código.|
+Sincronización Semanal (Sync) 1 vez a la semana |	Lunes, 7:00 PM (Hora de inicio del ciclo) |	30 min |	Establecer el objetivo del ciclo, planificar el trabajo y aplicar la Contabilidad de la Innovación (medir el progreso). |
+Encuentros de Desarrollo 3 veces a la semana	|Miércoles, Jueves, Sábado (Hora flexible a definir por el equipo)|	60 min	|Revisar el progreso de las tareas, resolver bloqueantes técnicos y realizar Programación en Parejas (Pair Programming) o Revisión de Código.|
 |Reunión de Emergencia |	Según necesidad	Viernes y/o Domingo |	60-90 min	|Activada solo si el trabajo está "pesado" o si se identifican bloqueantes críticos que ponen en riesgo el objetivo semanal.|
 |Retrospectiva / Demo|	Al final de cada ciclo	Último día del ciclo (A definir)|	90 min	|Mostrar los entregables completados y realizar una revisión de proceso para la mejora continua.|
