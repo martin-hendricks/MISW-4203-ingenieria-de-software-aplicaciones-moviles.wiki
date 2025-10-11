@@ -39,7 +39,7 @@ Encuentros de Desarrollo 3 veces a la semana	|Miércoles, Jueves, Sábado (Hora 
 |Retrospectiva / Demo|	Al final de cada ciclo	Último día del ciclo (A definir)|	90 min	|Mostrar los entregables completados y realizar una revisión de proceso para la mejora continua.|
 
 2. Lugar y Formato de las Reuniones
-
+|Parámetro|	Definición|
 |--------|--------|
 |Lugar	|Virtual y Remoto. | Usaremos una herramienta de videoconferencia consistente: Microsoft Teams.|
 |Forma de Convocatoria	|Se enviará una invitación de calendario recurrente a todos los miembros, incluyendo el enlace de acceso.|
