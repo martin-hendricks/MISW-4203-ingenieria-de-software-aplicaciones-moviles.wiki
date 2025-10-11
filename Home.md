@@ -37,3 +37,10 @@ Sincronización Semanal (Sync) 1 vez a la semana |	Lunes, 7:00 PM (Hora de inici
 Encuentros de Desarrollo 3 veces a la semana	|Miércoles, Jueves, Sábado (Hora flexible a definir por el equipo)|	60 min	|Revisar el progreso de las tareas, resolver bloqueantes técnicos y realizar Programación en Parejas (Pair Programming) o Revisión de Código.|
 |Reunión de Emergencia |	Según necesidad	Viernes y/o Domingo |	60-90 min	|Activada solo si el trabajo está "pesado" o si se identifican bloqueantes críticos que ponen en riesgo el objetivo semanal.|
 |Retrospectiva / Demo|	Al final de cada ciclo	Último día del ciclo (A definir)|	90 min	|Mostrar los entregables completados y realizar una revisión de proceso para la mejora continua.|
+
+2. Lugar y Formato de las Reuniones
+
+|--------|--------||--------|
+|Lugar	|Virtual y Remoto. | Usaremos una herramienta de videoconferencia consistente: Microsoft Teams.|
+|Forma de Convocatoria	|Se enviará una invitación de calendario recurrente a todos los miembros, incluyendo el enlace de acceso.|
+|Norma de Asistencia	|Comunicación Proactiva: Si no puedes asistir a una reunión, debes avisar al equipo con la máxima antelación (Acuerdo #3) y revisar las notas inmediatamente.|
