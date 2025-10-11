@@ -45,3 +45,40 @@ Encuentros de Desarrollo 3 veces a la semana	|Miércoles, Jueves, Sábado (Hora 
 | Lugar	|Virtual y Remoto. | Usaremos una herramienta de videoconferencia consistente: Microsoft Teams. |
 | Forma de Convocatoria	| Se enviará una invitación de calendario recurrente a todos los miembros, incluyendo el enlace de acceso. |
 | Norma de Asistencia	| Comunicación Proactiva: Si no puedes asistir a una reunión, debes avisar al equipo con la máxima antelación (Acuerdo #3) y revisar las notas inmediatamente. |
+
+3. Gestión y Cumplimiento de las Tareas
+Utilizaremos un enfoque basado en el Flujo (Kanban) dentro de nuestra cadencia semanal para asegurar la transparencia, la calidad y el cumplimiento.
+
+A. Herramientas de Gestión
+
+Tablero de Gestión de Elementos de Trabajo: Usaremos una herramienta digital Github Project para configurar nuestro Tablero Kanban, que será el "lugar" de trabajo virtual del equipo.
+
+Elementos de Trabajo: Todo lo que se requiera hacer debe estar capturado como una Historia de Usuario o Tarea en el tablero.
+
+B. Mecanismos de Aseguramiento y Cumplimiento
+
+ - Definición de Listo (DoR) y Definición de Hecho (DoD):
+
+DoR (Listo para Empezar): Una tarea solo puede tomarse si está clara, priorizada por el Dueño de Producto, y cuenta con los criterios de aceptación.
+
+DoD (Hecho y Entregable): Una tarea solo se mueve a la columna de "Completado" si cumple todos los estándares de calidad: código revisado (aprobado por otro compañero), pruebas pasadas, y documentación actualizada. El cumplimiento se mide por la DoD.
+
+- Gestión Proactiva de Bloqueantes:
+
+Cualquier impedimento que detenga el progreso debe ser escalado de inmediato a través de la comunicación del equipo y en la Sync de los Lunes (Acuerdo #4).
+
+El equipo tiene la responsabilidad colectiva de ayudar a remover los bloqueantes.
+
+- Flujo de Trabajo (Pull System):
+
+Las tareas se asignan por auto-selección (Pull): los miembros del equipo "jalan" la tarea priorizada del Backlog a la columna "En Curso" solo cuando tienen capacidad, fomentando el enfoque y evitando el exceso de WIP (Trabajo en Curso).
+
+- Revisión por Pares (Code Review):
+
+Para integrar cualquier cambio al repositorio principal, se requiere una Pull Request (PR) que debe ser aprobada por al menos un compañero (Acuerdo #2), manteniendo la calidad del código.
+
+- Validación y Cierre de Ciclo:
+
+La Demo de fin de ciclo no solo muestra el trabajo, sino que formaliza su aceptación por parte del cliente o instructor. Un trabajo no se considera exitoso si no ha sido aceptado.
+
+Esta estructura proporciona la disciplina necesaria para cumplir con los objetivos del curso, al tiempo que nos da la flexibilidad de adaptar el esfuerzo (Viernes/Domingo) a la carga de trabajo real.
