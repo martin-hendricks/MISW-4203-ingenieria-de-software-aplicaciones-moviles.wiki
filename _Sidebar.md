@@ -9,7 +9,7 @@ Este archivo centraliza todos los entregables y artefactos del proyecto, organiz
 * **Repositorio**
     * [Backlog / Planeación](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Inception#backlog)
     * [Diseño UX/UI](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Dise%C3%B1o-UI-UX)
-    * [Acta Semana 1](https://uniandes-my.sharepoint.com/:b:/g/personal/am_rodriguezs1_uniandes_edu_co1/ETBXwLq47spHlv69ggYm_YkB_4_ro2J6N-MnFnlQ-DavuQ?e=jWmRcv)
+    * [Acta Semana 1](https://uniandes-my.sharepoint.com/:b:/g/personal/am_rodriguezs1_uniandes_edu_co1/ER-oA5a0zshLg3vCbiNJzkEBmusFmf-XQibeORsFeKQfww?e=AWclbl)
     * [Retrospectiva]()
 
 ---
