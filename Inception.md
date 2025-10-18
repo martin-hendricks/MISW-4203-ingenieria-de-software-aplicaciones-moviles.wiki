@@ -3,14 +3,6 @@
 ### **[Project Repository](https://github.com/users/martin-hendricks/projects/3)
 Estas tareas deben completarse antes de iniciar el desarrollo de las historias de usuario individuales.
 
-| Asignado a | Estimación |
-| :--- | :--- |
-|  Angel Tejedor | N/A |
-| Mauricio Rodriguez | N/A |
-| Juan Acevedo | N/A |
-| Martin Romero | N/A |
-
-
 - [ ] **T-01 [Proyecto]:** Crear el proyecto en Android Studio con soporte para Jetpack Compose.
 - [ ] **T-02 [Dependencias]:** Configurar `build.gradle` con las librerías a usar.
 - [ ] **T-03 [Arquitectura]:** Establecer la estructura de paquetes para MVVM (`view`, `viewmodel`, `data`, etc.).
