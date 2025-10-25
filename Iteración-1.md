@@ -1,3 +1,13 @@
+# Arquitectura de la aplicación
+
+## Diseño arquitectónico:
+### Arquitectura utilizada: MVVM
+### Diagrama de clases
+### Diagrama de paquetes
+### Diagrama de componentes
+
+***
+
 # Estrategia de pruebas
 
 ## 1. Aplicación bajo pruebas: Vinilos
@@ -16,8 +26,6 @@
 * Consultar la información detallada de coleccionista
 * Crear un álbum
 * Agregar un álbum a un artista
-
-## Arquitectura de la aplicación
 
 ## 5. Contexto de la estrategia de pruebas
 
