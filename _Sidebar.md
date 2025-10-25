@@ -29,7 +29,7 @@ Este archivo centraliza todos los entregables y artefactos del proyecto, organiz
 
 * No historias de usuario implementadas
     * [Diseño arquitectónico]()
-    * [Estrategia de pruebas]()
+    * [Estrategia de pruebas](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Iteraci%C3%B3n-1#estrategia-de-pruebas)
     * **Artefactos de prueba**
         * [Inventario]()
         * [Script / Casos de prueba en Espresso]()
