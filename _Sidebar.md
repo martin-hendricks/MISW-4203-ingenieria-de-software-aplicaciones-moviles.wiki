@@ -28,7 +28,7 @@ Este archivo centraliza todos los entregables y artefactos del proyecto, organiz
     * [GitFlow]()
 
 * No historias de usuario implementadas
-    * [Diseño arquitectónico]()
+    * [Diseño arquitectónico](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Dise%C3%B1o-arquitectonico)
     * [Estrategia de pruebas](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Iteraci%C3%B3n-1#estrategia-de-pruebas)
     * **Artefactos de prueba**
         * [Inventario]()
