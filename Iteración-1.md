@@ -1,4 +1,3 @@
-## Iteración 1
+# Iteracion 1 
 
-# Estrategia de pruebas
-
+## Estrategia de pruebas
