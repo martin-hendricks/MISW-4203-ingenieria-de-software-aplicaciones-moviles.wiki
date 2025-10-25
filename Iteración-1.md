@@ -17,10 +17,12 @@
 * Crear un álbum
 * Agregar un álbum a un artista
 
-## 4. Contexto de la estrategia de pruebas
+## Arquitectura de la aplicación
+
+## 5. Contexto de la estrategia de pruebas
 
 
-## 5. TNT (Técnicas, Niveles y Tipos) de pruebas:
+## 6. TNT (Técnicas, Niveles y Tipos) de pruebas:
 
 En esta sección se detallan las técnicas de prueba que serán aplicadas durante el proyecto, clasificadas según su nivel, tipo y técnica. 
 
