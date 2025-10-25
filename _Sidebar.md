@@ -11,7 +11,7 @@ Este archivo centraliza todos los entregables y artefactos del proyecto, organiz
     * [Diseño UX/UI](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Dise%C3%B1o-UI-UX)
     * [Acta Semana 1](https://uniandes-my.sharepoint.com/:b:/g/personal/am_rodriguezs1_uniandes_edu_co1/ER-oA5a0zshLg3vCbiNJzkEBmusFmf-XQibeORsFeKQfww?e=AWclbl)
     * [Acta Semana 2](https://uniandes-my.sharepoint.com/:b:/g/personal/am_rodriguezs1_uniandes_edu_co1/ER5d2vifTPJHpprTmUr9ThMBc6HcwbaFaiY1y1VqoOhTlA?e=eiI6W5)
-    * [Retrospectiva]()
+    * [Retrospectiva](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Inception#retrospectiva)
 
 ---
 
