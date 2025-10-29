@@ -32,7 +32,7 @@ Este archivo centraliza todos los entregables y artefactos del proyecto, organiz
     * [Estrategia de pruebas](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Iteraci%C3%B3n-1#estrategia-de-pruebas)
     * **Artefactos de prueba**
         * [Inventario]()
-        * [Script / Casos de prueba en Espresso]()
+        * [Script / Casos de prueba en Espresso](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Escenarios-de-Prueba-E2E)
         * [Reportes de defectos]()
     * [Código de la app con las historias de usuario seleccionadas]()
 * **Retrospectiva**
