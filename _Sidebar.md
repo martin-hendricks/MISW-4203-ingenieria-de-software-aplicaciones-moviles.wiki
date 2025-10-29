@@ -20,12 +20,10 @@ Este archivo centraliza todos los entregables y artefactos del proyecto, organiz
 * [APK listo para instalar]()
 
 * **Repositorio**
-    * [README]()
-    * [Tablero]()
-    * [Labels y milestones]()
-    * [Issues]()
-    * [Wiki]()
-    * [GitFlow]()
+    * [README](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/blob/main/README.md)
+    * [Tablero](https://github.com/users/martin-hendricks/projects/3)
+    * [Labels y milestones](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/issues?q=is%3Aissue%20state%3Aopen%20milestone%3A%22Sprint%20I%22)
+    * [Issues](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/issues?q=is%3Aissue%20state%3Aopen%20milestone%3A%22Sprint%20I%22%20label%3Abug)
 
 * No historias de usuario implementadas
     * [Diseño arquitectónico](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Dise%C3%B1o-arquitectonico)
