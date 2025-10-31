@@ -17,7 +17,7 @@ Este archivo centraliza todos los entregables y artefactos del proyecto, organiz
 
 ## Iteración 1
 
-* [APK listo para instalar]()
+* [APK listo para instalar](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Listados-APK)
 
 * **Repositorio**
     * [README](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/blob/main/README.md)
@@ -39,7 +39,7 @@ Este archivo centraliza todos los entregables y artefactos del proyecto, organiz
 
 ## Iteración 2
 
-* [APK listo para instalar]()
+* [APK listo para instalar](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Listados-APK)
 * 5 historias de usuario implementadas
     * [Diseño arquitectónico]()
     * [Estrategia de pruebas]()
@@ -55,7 +55,7 @@ Este archivo centraliza todos los entregables y artefactos del proyecto, organiz
 
 ## Iteración 3
 
-* [APK listo para instalar]()
+* [APK listo para instalar](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Listados-APK)
 * **8 historias de usuario implementadas**
     * [Diseño arquitectónico]()
     * [Estrategia de pruebas]()
