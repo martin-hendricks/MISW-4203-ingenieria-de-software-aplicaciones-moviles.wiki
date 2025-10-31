@@ -34,6 +34,10 @@ La app Android opera como cliente de la API REST **BackVynils**, validando la co
 La interfaz se basa en el prototipo de Figma: [https://daily-bulb-34795725.figma.site](https://daily-bulb-34795725.figma.site)  
 Las pruebas de UI verificarán adherencia al diseño y principios de **Material Design**.
 
+## 1.9 Diseño arquitectónico
+
+[Link al diseño arquitectónico](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Dise%C3%B1o-arquitectonico)
+
 ---
 
 ## 2. Estrategia de Pruebas
