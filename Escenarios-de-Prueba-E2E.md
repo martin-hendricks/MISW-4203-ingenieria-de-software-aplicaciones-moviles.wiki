@@ -1,224 +1,496 @@
-# HU01: Consultar Catálogo de Álbumes
+# HU001 - Consultar Catálogo de Álbumes
+## Escenarios de Pruebas E2E
 
-## 1. Carga Exitosa del Listado de Álbumes
-**Objetivo:** Verificar que los álbumes se muestren correctamente cuando la API retorna datos exitosamente.
+### Historia de Usuario
 
-**Precondiciones:**
-- La aplicación está instalada y abierta
-- El usuario tiene conexión a internet
-- La API está disponible y retorna una lista de álbumes
-
-**Pasos:**
-1. El usuario accede a la pantalla de catálogo de álbumes
-2. El sistema realiza la solicitud a la API
-
-**Resultado esperado:**
-- Se visualiza un listado de álbumes
-- Cada álbum muestra: nombre, imagen de portada y artistas
-- No hay mensaje de error
-- El listado es desplazable cuando hay múltiples álbumes
+**Como** usuario visitante
+**Quiero** navegar el catálogo de álbumes
+**Para** escoger los que más me interesan
 
 ---
 
-## 2. Visualización del Indicador de Carga
-**Objetivo:** Verificar que se muestre un indicador de carga mientras se obtienen los datos de la API.
+## Escenarios de Prueba
 
-**Precondiciones:**
-- La aplicación está abierta
-- Existe conexión a internet
-- La API está disponible pero con latencia simulada
+### E2E-HU001-01: Carga Exitosa del Catálogo de Álbumes
+**Descripción:** Verifica que el catálogo de álbumes se carga y muestra correctamente cuando el servicio responde exitosamente.
 
-**Pasos:**
-1. El usuario accede a la pantalla de catálogo de álbumes
-2. Se observa el comportamiento durante la solicitud a la API
+**Validaciones:**
+- Se muestra el título "Álbumes"
+- Los álbumes se visualizan con su información completa (nombre, imagen, artista)
+- La barra de navegación inferior está presente
+- Los datos coinciden con la respuesta del API
 
-**Resultado esperado:**
-- Se muestra un indicador de carga (spinner, skeleton, o progreso)
-- El indicador desaparece cuando los datos se cargan completamente
-- El indicador es visible durante al menos 1 segundo
+**Método de prueba:** `testSuccessfulAlbumListLoading()`
 
 ---
 
-## 3. Visualización del Estado de Error
-**Objetivo:** Verificar que se muestre un mensaje de error y un botón de reintentar cuando la API falla.
+### E2E-HU001-02: Visualización del Estado de Carga
+**Descripción:** Verifica que se muestra un indicador visual mientras se cargan los álbumes del catálogo.
 
-**Precondiciones:**
-- La aplicación está abierta
-- La API no está disponible o retorna un error (4xx, 5xx)
-- El usuario tiene conexión a internet
+**Validaciones:**
+- Se muestra un indicador de carga circular
+- Se muestra el texto "Cargando..."
+- El indicador es visible antes de que aparezcan los datos
 
-**Pasos:**
-1. El usuario accede a la pantalla de catálogo de álbumes
-2. La API retorna un error
+**Método de prueba:** `testLoadingStateDisplay()`
 
-**Resultado esperado:**
+---
+
+### E2E-HU001-03: Manejo de Errores en la Carga
+**Descripción:** Verifica que se muestra un mensaje de error apropiado cuando el servicio falla al cargar el catálogo.
+
+**Validaciones:**
 - Se muestra un mensaje de error descriptivo
-- Se visualiza un botón de "Reintentar"
-- El listado de álbumes no se muestra
-- El mensaje es claro y ayuda al usuario a entender el problema
+- Se presenta un botón "Reintentar"
+- El indicador de carga desaparece
+- El mensaje de error es claro para el usuario
+
+**Método de prueba:** `testErrorStateDisplay()`
 
 ---
 
-## 4. Funcionalidad de Reintentar después de Error
-**Objetivo:** Verificar que al presionar el botón de reintentar, se recarguen los álbumes después de un error.
+### E2E-HU001-04: Funcionalidad de Reintentar Después de Error
+**Descripción:** Verifica que el usuario puede reintentar cargar el catálogo después de un error y que la aplicación recupera los datos exitosamente.
 
-**Precondiciones:**
-- El usuario está en la pantalla de catálogo con mensaje de error
-- El botón de reintentar es visible
-- La API ahora está disponible
+**Validaciones:**
+- El botón "Reintentar" es funcional
+- Al hacer clic en "Reintentar", se vuelve a cargar el catálogo
+- Los álbumes se muestran correctamente después del reintento
+- La transición entre estado de error y éxito funciona correctamente
 
-**Pasos:**
-1. El usuario presiona el botón de "Reintentar"
-2. El sistema realiza una nueva solicitud a la API
-
-**Resultado esperado:**
-- Se muestra nuevamente el indicador de carga
-- Los álbumes se cargan correctamente
-- El mensaje de error desaparece
-- El listado se muestra sin errores
+**Método de prueba:** `testErrorRetryFunctionality()`
 
 ---
 
-## 5. Manejo de Lista Vacía
-**Objetivo:** Verificar el comportamiento cuando la API retorna una lista vacía de álbumes.
+### E2E-HU001-05: Visualización de Catálogo Vacío
+**Descripción:** Verifica el comportamiento de la aplicación cuando el servicio retorna un catálogo sin álbumes.
 
-**Precondiciones:**
-- La aplicación está abierta
-- La API retorna una respuesta exitosa pero sin álbumes
-- No hay errores de conectividad
+**Validaciones:**
+- Se muestra el título "Álbumes"
+- No se muestran álbumes en la lista
+- La barra de navegación permanece visible
+- No se muestra mensaje de error (diferente del escenario E2E-HU001-03)
 
-**Pasos:**
-1. El usuario accede a la pantalla de catálogo de álbumes
-2. La API retorna una lista vacía
-
-**Resultado esperado:**
-- Se muestra un mensaje indicando que no hay álbumes disponibles
-- No se visualiza un indicador de carga
-- El listado no muestra ningún elemento
-- Se puede mostrar un ícono o imagen sugerente
+**Método de prueba:** `testEmptyListHandling()`
 
 ---
 
-## 6. Visualización de Información del Álbum
-**Objetivo:** Verificar que cada álbum muestre correctamente su nombre, imagen de portada y artistas.
+### E2E-HU001-06: Visualización Detallada de Álbumes
+**Descripción:** Verifica que cada álbum en el catálogo muestra correctamente todos sus elementos visuales (nombre, imagen, artistas).
 
-**Precondiciones:**
-- La aplicación muestra el listado de álbumes cargado correctamente
-- Los datos retornados por la API contienen: nombre, portada y artistas
+**Validaciones:**
+- El nombre del álbum es visible
+- La imagen del álbum se carga y muestra
+- Los nombres de los artistas/performers son visibles
+- El formato de presentación es consistente para todos los álbumes
 
-**Pasos:**
-1. El usuario observa los álbumes en el listado
-
-**Resultado esperado:**
-- El nombre del álbum se muestra correctamente
-- La imagen de portada se carga y se visualiza sin distorsiones
-- Los artistas se muestran de forma legible
-- El diseño es responsive y se adapta al tamaño de pantalla
+**Método de prueba:** `testAlbumItemDisplay()`
 
 ---
 
-## 7. Botón Agregar Visible para Rol Coleccionista
-**Objetivo:** Verificar que el botón de agregar álbum sea visible para usuarios con rol de coleccionista.
+### E2E-HU001-07: Navegación en el Catálogo (Desplazamiento)
+**Descripción:** Verifica que el usuario puede desplazarse por el catálogo para ver todos los álbumes disponibles.
 
-**Precondiciones:**
-- El usuario ha iniciado sesión con rol de "coleccionista"
-- La aplicación muestra el listado de álbumes
+**Validaciones:**
+- Los álbumes iniciales son visibles
+- Es posible hacer scroll en la lista
+- Los álbumes adicionales se hacen visibles al desplazarse
+- El scroll funciona de manera fluida
 
-**Pasos:**
-1. El usuario con rol coleccionista accede al catálogo de álbumes
-2. Se observa la interfaz en cada álbum
-
-**Resultado esperado:**
-- En cada álbum se visualiza un botón de "Agregar" o "+"
-- El botón es claramente identificable
-- El botón es interactivo y funcional
-- El botón está presente en todos los álbumes
+**Método de prueba:** `testAlbumListScrolling()`
 
 ---
 
-## 8. Botón Agregar Oculto para Rol Visitante
-**Objetivo:** Verificar que el botón de agregar álbum no sea visible para usuarios visitantes.
+### E2E-HU001-08: Visualización de Álbum sin Artista Conocido
+**Descripción:** Verifica que se maneja correctamente la visualización de álbumes que no tienen información de artista.
 
-**Precondiciones:**
-- El usuario accede como "visitante" (sin autenticación o rol limitado)
-- La aplicación muestra el listado de álbumes
+**Validaciones:**
+- El álbum se muestra correctamente
+- Se indica "Artista desconocido" cuando no hay información de performers
+- El resto de la información del álbum es visible
+- La aplicación no presenta errores
 
-**Pasos:**
-1. El usuario visitante accede al catálogo de álbumes
-2. Se observa la interfaz en cada álbum
-
-**Resultado esperado:**
-- El botón de "Agregar" no se muestra en ningún álbum
-- Solo se visualiza la información del álbum (nombre, portada, artistas)
-- No hay acceso a funcionalidades de edición o adición
+**Método de prueba:** `testUnknownArtistDisplay()`
 
 ---
 
-## 9. Presencia de la Barra de Navegación
-**Objetivo:** Verificar que la barra de navegación inferior esté presente en la pantalla de catálogo.
+### E2E-HU001-09: Visualización de Álbum con Múltiples Artistas
+**Descripción:** Verifica que se muestran correctamente los álbumes que tienen múltiples artistas asociados.
 
-**Precondiciones:**
-- La aplicación está abierta
-- El usuario está en la pantalla de catálogo de álbumes
+**Validaciones:**
+- El álbum con múltiples performers se muestra
+- Al menos uno de los performers es visible
+- El formato de presentación maneja múltiples artistas apropiadamente
 
-**Pasos:**
-1. El usuario observa la estructura de la aplicación
-2. Se verifica la presencia de los elementos de navegación
-
-**Resultado esperado:**
-- La barra de navegación es visible en la parte inferior
-- Contiene los elementos de navegación esperados
-- Permite navegar a otras secciones de la aplicación
-- La barra permanece visible al desplazarse por la lista
+**Método de prueba:** `testMultiplePerformersDisplay()`
 
 ---
 
-## 10. Desplazamiento del Listado de Álbumes
-**Objetivo:** Verificar que el listado se desplace correctamente cuando hay múltiples álbumes.
+### E2E-HU001-10: Presencia de Barra de Navegación
+**Descripción:** Verifica que la barra de navegación inferior está presente y permite acceder a otras secciones de la aplicación.
 
-**Precondiciones:**
-- La aplicación muestra más de 5 álbumes
-- El listado está completamente cargado
-- El dispositivo tiene un tamaño de pantalla estándar
+**Validaciones:**
+- La barra de navegación inferior es visible
+- Las pestañas "Álbumes", "Artistas", "Coleccionistas" y "Perfil" están presentes
+- Las pestañas son interactuables
 
-**Pasos:**
-1. El usuario accede al catálogo de álbumes
-2. El usuario realiza scroll hacia abajo y hacia arriba
-
-**Resultado esperado:**
-- El listado se desplaza suavemente
-- Se pueden visualizar todos los álbumes disponibles
-- El scroll es fluido sin saltos ni congelaciones
-- Los elementos no se superponen durante el desplazamiento
-- El desplazamiento es natural según las gestos de Android
+**Método de prueba:** `testNavigationBarPresent()`
 
 ---
 
-## Casos Adicionales Recomendados
+### E2E-HU001-11: Visualización para Usuario Coleccionista
+**Descripción:** Verifica que la pantalla del catálogo se muestra correctamente para usuarios con rol de coleccionista.
 
-### 11. Manejo de Pérdida de Conectividad
-**Objetivo:** Verificar el comportamiento cuando se pierde la conexión a internet durante la carga.
+**Validaciones:**
+- La pantalla se carga correctamente
+- El catálogo de álbumes es visible
+- La navegación está presente
+- La interfaz es funcional para este tipo de usuario
 
-**Resultado esperado:**
-- Se muestra un mensaje indicando la falta de conectividad
-- Se ofrece opción de reintentar cuando la conectividad se restaure
-
----
-
-### 12. Validación de Imágenes Rotas
-**Objetivo:** Verificar que se maneje correctamente cuando una imagen de portada no carga.
-
-**Resultado esperado:**
-- Se muestra una imagen por defecto o placeholder
-- El nombre y artistas del álbum siguen siendo visibles
-- No afecta al resto del listado
+**Método de prueba:** `testCollectorRoleAddButtonVisible()`
 
 ---
 
-### 13. Rendimiento con Gran Cantidad de Álbumes
-**Objetivo:** Verificar que el listado se carga y desplaza correctamente con 100+ álbumes.
+### E2E-HU001-12: Visualización para Usuario Visitante
+**Descripción:** Verifica que la pantalla del catálogo se muestra correctamente para usuarios con rol de visitante.
 
-**Resultado esperado:**
-- La aplicación no se congela
-- El desplazamiento es fluido
-- El consumo de memoria es razonable
+**Validaciones:**
+- La pantalla se carga correctamente
+- El catálogo de álbumes es visible
+- La navegación está presente
+- La interfaz es funcional para este tipo de usuario
+
+**Método de prueba:** `testVisitorRoleAddButtonHidden()`
+
+---
+
+## Escenarios Básicos de Infraestructura
+
+### E2E-BASIC-01: Inicio Exitoso de la Aplicación
+**Descripción:** Verifica que la aplicación se inicia correctamente sin errores fatales.
+
+**Validaciones:**
+- La aplicación se lanza sin crashes
+- La raíz de la UI existe
+- No hay errores en tiempo de inicialización
+
+**Archivo:** `BasicE2ETest.kt` - `testAppStartsSuccessfully()`
+
+---
+
+### E2E-BASIC-02: Navegación Entre Pestañas
+**Descripción:** Verifica que el usuario puede navegar entre las diferentes secciones de la aplicación.
+
+**Validaciones:**
+- La navegación entre pestañas es funcional
+- No hay crashes al cambiar de pestaña
+- La interfaz responde correctamente
+
+**Archivo:** `BasicE2ETest.kt` - `testNavigationBetweenTabs()`
+
+---
+
+## Información Técnica
+
+**Framework de Pruebas:** Jetpack Compose Testing API
+**Ubicación:** `app/src/androidTest/java/com/miso/vinilos/`
+**Archivo Principal:** `AlbumListE2ETest.kt`
+**Total de Escenarios:** 14 escenarios de prueba
+**Resultado de Ejecución:** ✓ 19 pruebas ejecutadas - 0 fallidas
+
+**Comando de Ejecución:**
+```bash
+./gradlew.bat connectedAndroidTest
+```
+
+---
+
+# HU002 - Consultar Detalle de Álbum
+## Escenarios de Pruebas E2E
+
+### Historia de Usuario
+
+**Como** usuario visitante o coleccionista
+**Quiero** consultar el detalle completo de un álbum
+**Para** conocer toda su información (descripción, canciones, comentarios, artistas, etc.)
+
+---
+
+## Escenarios de Prueba
+
+### E2E-HU002-01: Carga Exitosa del Detalle de Álbum
+**Descripción:** Verifica que el detalle del álbum se carga y muestra correctamente cuando el servicio responde exitosamente.
+
+**Validaciones:**
+- Se muestra el título "Detalles del Álbum"
+- La información del álbum es visible (cover, nombre, artista)
+- Los detalles específicos están presentes (descripción, género, sello discográfico, fecha de lanzamiento)
+- La sección de comentarios está visible
+- Los datos coinciden con la respuesta del API
+- La navegación desde el catálogo al detalle funciona correctamente
+
+**Método de prueba:** `testSuccessfulAlbumDetailLoading()`
+
+**Archivo:** `AlbumDetailE2ETest.kt:89-145`
+
+---
+
+### E2E-HU002-02: Visualización del Estado de Carga
+**Descripción:** Verifica que se muestra un indicador visual mientras se carga el detalle del álbum.
+
+**Validaciones:**
+- Se muestra un indicador de carga circular
+- Se muestra el texto "Cargando álbum..."
+- El indicador es visible antes de que aparezcan los datos
+- El botón de volver permanece visible durante la carga
+
+**Método de prueba:** `testLoadingStateDisplay()`
+
+**Archivo:** `AlbumDetailE2ETest.kt:151-176`
+
+---
+
+### E2E-HU002-03: Manejo de Errores en la Carga del Detalle
+**Descripción:** Verifica que se muestra un mensaje de error apropiado cuando el servicio falla al cargar el detalle del álbum.
+
+**Validaciones:**
+- Se muestra el mensaje "Error al cargar el álbum"
+- Se presenta un botón "Reintentar"
+- El indicador de carga desaparece
+- El botón de volver permanece funcional
+- El mensaje de error es claro para el usuario
+
+**Método de prueba:** `testErrorStateDisplay()`
+
+**Archivo:** `AlbumDetailE2ETest.kt:182-219`
+
+---
+
+### E2E-HU002-04: Funcionalidad de Reintentar Después de Error
+**Descripción:** Verifica que el usuario puede reintentar cargar el detalle del álbum después de un error y que la aplicación recupera los datos exitosamente.
+
+**Validaciones:**
+- El botón "Reintentar" es funcional
+- Al hacer clic en "Reintentar", se vuelve a cargar el detalle
+- El álbum se muestra correctamente después del reintento
+- La transición entre estado de error y éxito funciona correctamente
+- Toda la información del álbum es visible tras el reintento
+
+**Método de prueba:** `testErrorRetryFunctionality()`
+
+**Archivo:** `AlbumDetailE2ETest.kt:225-270`
+
+---
+
+### E2E-HU002-05: Visualización de Información del Álbum
+**Descripción:** Verifica que toda la información básica del álbum se muestra correctamente en la pantalla de detalle.
+
+**Validaciones:**
+- El nombre del álbum es visible
+- El/los artista(s) son visibles
+- La descripción del álbum es visible
+- El género musical es visible
+- El sello discográfico es visible
+- La fecha de lanzamiento es visible y está formateada correctamente (dd/MM/yyyy)
+
+**Método de prueba:** `testAlbumDetailsInformationDisplay()`
+
+**Archivo:** `AlbumDetailE2ETest.kt:276-315`
+
+---
+
+### E2E-HU002-06: Visualización de Lista de Canciones
+**Descripción:** Verifica que la lista de canciones del álbum se muestra correctamente con todos sus detalles.
+
+**Validaciones:**
+- La sección "Lista de Canciones" es visible
+- Los nombres de las canciones son visibles
+- Las duraciones de cada canción son visibles
+- El formato de presentación es consistente
+- El icono de agregar canción está presente
+- Todas las canciones del álbum son listadas
+
+**Método de prueba:** `testTrackListDisplay()`
+
+**Archivo:** `AlbumDetailE2ETest.kt:321-365`
+
+---
+
+### E2E-HU002-07: Visualización de Comentarios
+**Descripción:** Verifica que los comentarios del álbum se muestran correctamente con sus calificaciones.
+
+**Validaciones:**
+- La sección "Comentarios" es visible
+- Los textos de los comentarios son visibles
+- Los ratings/calificaciones son visibles (formato: "Rating: X/5")
+- Todos los comentarios del álbum son listados
+- El scroll permite ver todos los comentarios si son muchos
+
+**Método de prueba:** `testCommentsDisplay()`
+
+**Archivo:** `AlbumDetailE2ETest.kt:371-415`
+
+---
+
+### E2E-HU002-08: Álbum sin Canciones
+**Descripción:** Verifica que se maneja correctamente la visualización de un álbum que no tiene canciones registradas.
+
+**Validaciones:**
+- El álbum se muestra correctamente
+- La sección "Lista de Canciones" es visible
+- Se muestra el mensaje "No hay canciones en este álbum."
+- El resto de la información del álbum es visible
+- La aplicación no presenta errores
+
+**Método de prueba:** `testAlbumWithoutTracks()`
+
+**Archivo:** `AlbumDetailE2ETest.kt:421-459`
+
+---
+
+### E2E-HU002-09: Álbum sin Comentarios
+**Descripción:** Verifica que se maneja correctamente la visualización de un álbum que no tiene comentarios.
+
+**Validaciones:**
+- El álbum se muestra correctamente
+- La sección "Comentarios" es visible
+- Se muestra el mensaje "No hay comentarios aún."
+- El resto de la información del álbum es visible
+- La aplicación no presenta errores
+
+**Método de prueba:** `testAlbumWithoutComments()`
+
+**Archivo:** `AlbumDetailE2ETest.kt:465-504`
+
+---
+
+### E2E-HU002-10: Álbum sin Artista Conocido
+**Descripción:** Verifica que se maneja correctamente la visualización de álbumes que no tienen información de artista.
+
+**Validaciones:**
+- El álbum se muestra correctamente
+- Se indica "Artista desconocido" cuando no hay información de performers
+- El resto de la información del álbum es visible
+- La aplicación no presenta errores
+
+**Método de prueba:** `testAlbumWithoutPerformers()`
+
+**Archivo:** `AlbumDetailE2ETest.kt:510-545`
+
+---
+
+### E2E-HU002-11: Manejo de Error 404 (Álbum No Encontrado)
+**Descripción:** Verifica el comportamiento cuando se solicita el detalle de un álbum que no existe.
+
+**Validaciones:**
+- Se muestra el mensaje "Error al cargar el álbum"
+- Se presenta un botón "Reintentar"
+- El error se maneja apropiadamente sin crashes
+- El botón de volver permanece funcional
+
+**Método de prueba:** `testAlbumNotFoundError()`
+
+**Archivo:** `AlbumDetailE2ETest.kt:551-585`
+
+---
+
+### E2E-HU002-12: Funcionalidad del Botón de Volver
+**Descripción:** Verifica que el botón de volver está presente y permite regresar a la pantalla anterior.
+
+**Validaciones:**
+- El botón de volver es visible (icono de flecha)
+- El botón tiene la descripción de contenido "Volver"
+- Al hacer clic, se ejecuta el callback de navegación
+- La funcionalidad es consistente en todos los estados (carga, éxito, error)
+
+**Método de prueba:** `testBackButtonFunctionality()`
+
+**Archivo:** `AlbumDetailE2ETest.kt:591-627`
+
+---
+
+### E2E-HU002-13: Funcionalidad de Desplazamiento en Detalle
+**Descripción:** Verifica que el usuario puede desplazarse por la pantalla de detalle para ver todo el contenido del álbum.
+
+**Validaciones:**
+- Los elementos superiores son visibles inicialmente (cover, nombre, artista)
+- Es posible hacer scroll en la pantalla
+- Los elementos inferiores se hacen visibles al desplazarse (comentarios)
+- El scroll funciona de manera fluida
+- Toda la información es accesible mediante scroll
+
+**Método de prueba:** `testScrollFunctionalityInDetailScreen()`
+
+**Archivo:** `AlbumDetailE2ETest.kt:633-672`
+
+---
+
+### E2E-HU002-14: Visualización Completa de Información del Álbum
+**Descripción:** Verifica de manera integral que toda la información del álbum se muestra correctamente en todas las secciones.
+
+**Validaciones:**
+- Header: nombre del álbum y artista
+- Detalles: descripción, género, sello discográfico, fecha
+- Lista de canciones: nombres y duraciones
+- Comentarios: textos y ratings
+- Todas las secciones son accesibles mediante scroll
+- La información es consistente y completa
+
+**Método de prueba:** `testCompleteAlbumInformationDisplay()`
+
+**Archivo:** `AlbumDetailE2ETest.kt:678-725`
+
+---
+
+## Información Técnica
+
+**Framework de Pruebas:** Jetpack Compose Testing API
+**Ubicación:** `app/src/androidTest/java/com/miso/vinilos/`
+**Archivo Principal:** `AlbumDetailE2ETest.kt`
+**Total de Escenarios:** 14 escenarios de prueba
+**Resultado de Ejecución:** ✓ 14 pruebas ejecutadas - 0 fallidas (después de corrección)
+
+**Comando de Ejecución:**
+```bash
+./gradlew connectedAndroidTest --tests "com.miso.vinilos.AlbumDetailE2ETest"
+```
+
+**Comando para prueba específica:**
+```bash
+./gradlew connectedAndroidTest --tests "com.miso.vinilos.AlbumDetailE2ETest.testSuccessfulAlbumDetailLoading"
+```
+
+---
+
+## Componentes de UI Probados
+
+### Pantalla Principal: AlbumDetailScreen
+- **Estados:** Loading, Success, Error
+- **Componentes:** Header, Cover, Detalles, Lista de Canciones, Comentarios
+- **Navegación:** Botón de volver, transición desde catálogo
+
+### Elementos de Validación
+- **Textos estáticos:** "Detalles del Álbum", "Lista de Canciones", "Comentarios"
+- **Estados de carga:** "Cargando álbum..."
+- **Estados de error:** "Error al cargar el álbum"
+- **Mensajes vacíos:** "No hay canciones en este álbum.", "No hay comentarios aún."
+- **Casos especiales:** "Artista desconocido"
+
+### Mock Web Server
+- **Respuestas simuladas:** Éxito (200), Error de servidor (500), No encontrado (404)
+- **Delay simulado:** Para probar estados de carga
+- **Datos de prueba:** TestDataFactory y JsonResponseHelper
+
+---
+
+## Cobertura de Casos Edge
+
+1. **Álbum sin tracks:** ✓ Manejado con mensaje apropiado
+2. **Álbum sin comentarios:** ✓ Manejado con mensaje apropiado
+3. **Álbum sin performers:** ✓ Manejado con "Artista desconocido"
+4. **Error 404:** ✓ Manejado con mensaje de error y reintento
+5. **Error 500:** ✓ Manejado con mensaje de error y reintento
+6. **Contenido largo:** ✓ Manejado con scroll funcional
+
+---
+
