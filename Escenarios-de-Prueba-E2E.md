@@ -1,3 +1,6 @@
+[HU001 - Consultar Catálogo de Álbumes](#hu001---consultar-catálogo-de-álbumes)
+[HU002 - Consultar Detalle de Álbum](#hu002---consultar-detalle-de-álbum)
+
 # HU001 - Consultar Catálogo de Álbumes
 ## Escenarios de Pruebas E2E
 
