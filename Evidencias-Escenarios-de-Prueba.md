@@ -13,9 +13,7 @@ Este documento muestra los resultados de las pruebas de UI (Compose) y la implem
 
 | Resultado Test (Compose) | Vista en Dispositivo |
 | :---: | :---: |
-| ![Test E2E-HU001-01](ruta/a/E2E-HU001-01_test.png) |
-<img width="600" height="1200" alt="AlbumListE2ETest-testAlbumItemDisplay-01-lista-cargada" src="https://github.com/user-attachments/assets/0cf7edb0-3ebc-4b7b-91e7-41893cc743f1" />
- |
+| ![Test E2E-HU001-01](ruta/a/E2E-HU001-01_test.png) | <img width="600" height="1200" alt="AlbumListE2ETest-testAlbumItemDisplay-01-lista-cargada" src="https://github.com/user-attachments/assets/0cf7edb0-3ebc-4b7b-91e7-41893cc743f1" /> |
 
 ---
 
