@@ -35,4 +35,4 @@ Durante esta semana se ejecutaron pruebas de extremo a extremo (E2E) sobre las f
 
 ## Incidencias detectadas
 
-Durante la revisión de los resultados se identificaron dos incidencias, relacionadas con problemas visuales, estas fueron relacionadas en la seccion de issues del repositorio con la etiqueta de **bug**
+Durante la revisión de los resultados se identificaron dos incidencias relacionadas con problemas visuales, se pueden encontrar en la sección de issues del repositorio con la etiqueta de **bug**
