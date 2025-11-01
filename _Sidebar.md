@@ -25,7 +25,7 @@ Este archivo centraliza todos los entregables y artefactos del proyecto, organiz
     * [Labels y milestones](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/issues?q=is%3Aissue%20milestone%3A%22Sprint%20I%22)
     * [Issues](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/issues?q=is%3Aissue%20milestone%3A%22Sprint%20I%22%20label%3Abug)
 
-* No historias de usuario implementadas
+* 2 historias de usuario implementadas
     * [Diseño arquitectónico](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Dise%C3%B1o-arquitectonico)
     * [Estrategia de pruebas](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Iteraci%C3%B3n-1#estrategia-de-pruebas)
     * **Artefactos de prueba**
