@@ -141,7 +141,7 @@ Durante esta semana se ejecutaron pruebas de extremo a extremo (E2E) sobre las f
 
 ## Incidencias detectadas
 
-Durante la revisión de los resultados se identificaron dos incidencias relacionadas con problemas visuales, se pueden encontrar en la sección de issues del repositorio con la etiqueta de **[bug](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Iteraci%C3%B3n-1)**
+Durante la revisión de los resultados se identificaron dos incidencias relacionadas con problemas visuales, se pueden encontrar en la sección de issues del repositorio con la etiqueta de **[bug](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/issues?q=is%3Aissue%20%20label%3Abug)**
 
 
 
