@@ -127,8 +127,8 @@ Durante esta semana se ejecutaron pruebas de extremo a extremo (E2E) sobre las f
 #### Resultados escenarios básicos
 | ID Escenario | Funcionalidad | Descripción | Enlace a evidencias |
 |--------------|---------------|-------------|---------------------|
-| E2E-BASIC-01 | Inicio Exitoso de la Aplicación | Verifica que la aplicación se inicia correctamente sin crashes, con raíz de UI existente y sin errores en tiempo de inicialización. | 📦 [Evidencia](https://uniandes-my.sharepoint.com/:u:/g/personal/am_rodriguezs1_uniandes_edu_co1/ESkzjG_zHU5IjDqg1ZeUoY4B5ZKSEiy8wd-B5CWMd_2-Mg?e=lPwcDT) |
-| E2E-BASIC-02 | Navegación Entre Pestañas | Verifica que el usuario puede navegar entre diferentes secciones sin crashes y con interfaz respondiendo correctamente. | 📦 [Evidencia](https://uniandes-my.sharepoint.com/:u:/g/personal/am_rodriguezs1_uniandes_edu_co1/ESkzjG_zHU5IjDqg1ZeUoY4B5ZKSEiy8wd-B5CWMd_2-Mg?e=lPwcDT) |
+| E2E-BASIC-01 | Inicio Exitoso de la Aplicación | Verifica que la aplicación se inicia correctamente sin crashes, con raíz de UI existente y sin errores en tiempo de inicialización. | 📦 [Evidencia](https://uniandes-my.sharepoint.com/:b:/g/personal/am_rodriguezs1_uniandes_edu_co1/EYNB5ixawKxGoIOCVMUW9vYBfiQJtcrAoxHwhbTBt7ig1w?e=SOhq3P) |
+| E2E-BASIC-02 | Navegación Entre Pestañas | Verifica que el usuario puede navegar entre diferentes secciones sin crashes y con interfaz respondiendo correctamente. | 📦 [Evidencia](https://uniandes-my.sharepoint.com/:b:/g/personal/am_rodriguezs1_uniandes_edu_co1/EUmEmyK6AzdDuy7eJofL46IBNmRDTFePExGzPEbJuQ2z9g?e=QzjBZH) |
 
 
 #### Resultados detalle de Album
