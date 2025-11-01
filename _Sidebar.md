@@ -32,6 +32,7 @@ Este archivo centraliza todos los entregables y artefactos del proyecto, organiz
         * [Escenarios de prueba en Espresso](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Escenarios-de-Prueba-E2E)
         * [Reportes de defectos](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/issues?q=is%3Aissue%20%20label%3Abug)
     * [Código de la app con las historias de usuario seleccionadas]()
+    * [Resultado de las pruebas]()
 * **Retrospectiva**
 
 ---
