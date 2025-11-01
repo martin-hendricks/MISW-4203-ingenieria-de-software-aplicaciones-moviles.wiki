@@ -100,7 +100,9 @@ Se sigue la pirámide de pruebas (no el cono de helado):
 
 ---
 
-## 4. Lista de escenarios de pruebas
+## 4. Resultados estrategia de pruebas
+
+### Lista de escenarios de pruebas
 
 Durante esta semana se ejecutaron pruebas de extremo a extremo (E2E) sobre las funcionalidades escogidas en la estrategia de pruebas. Estas pruebas automatizadas fueron implementadas con Espresso.
 
