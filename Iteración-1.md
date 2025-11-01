@@ -108,6 +108,7 @@ Durante esta semana se ejecutaron pruebas de extremo a extremo (E2E) sobre las f
 
 **Nota**: Para la visualización de las evidencias es necesario que se descargue el archivo ZIP adjunto y se extraiga su contenido en la carpeta de su preferencia, una vez realizado esto puede navegar hasta el archivo **index.html** para la visualización. 
 
+#### Resultados Lista Albumes
 | ID Escenario | Funcionalidad | Descripción | Enlace a evidencias |
 |--------------|---------------|-------------|---------------------|
 | E2E-HU001-01 | Carga Exitosa del Catálogo de Álbumes | Verifica que el catálogo de álbumes se carga y muestra correctamente cuando el servicio responde exitosamente. Validaciones: título "Álbumes", información completa de álbumes, barra de navegación, coincidencia con API. | 📦 [Evidencia]() |
@@ -122,6 +123,10 @@ Durante esta semana se ejecutaron pruebas de extremo a extremo (E2E) sobre las f
 | E2E-HU001-10 | Presencia de Barra de Navegación | Verifica que la barra de navegación inferior es visible e interactuable con pestañas: "Álbumes", "Artistas", "Coleccionistas" y "Perfil". | 📦 [Evidencia](https://uniandes-my.sharepoint.com/:u:/g/personal/am_rodriguezs1_uniandes_edu_co1/ESkzjG_zHU5IjDqg1ZeUoY4B5ZKSEiy8wd-B5CWMd_2-Mg?e=lPwcDT) |
 | E2E-HU001-11 | Visualización para Usuario Coleccionista | Verifica que la pantalla del catálogo se carga y funciona correctamente para usuarios con rol de coleccionista, incluyendo navegación. | 📦 [Evidencia](https://uniandes-my.sharepoint.com/:u:/g/personal/am_rodriguezs1_uniandes_edu_co1/ESkzjG_zHU5IjDqg1ZeUoY4B5ZKSEiy8wd-B5CWMd_2-Mg?e=lPwcDT) |
 | E2E-HU001-12 | Visualización para Usuario Visitante | Verifica que la pantalla del catálogo se carga y funciona correctamente para usuarios con rol de visitante, incluyendo navegación. | 📦 [Evidencia](https://uniandes-my.sharepoint.com/:u:/g/personal/am_rodriguezs1_uniandes_edu_co1/ESkzjG_zHU5IjDqg1ZeUoY4B5ZKSEiy8wd-B5CWMd_2-Mg?e=lPwcDT) |
+
+#### Resultados escenarios básicos
+| ID Escenario | Funcionalidad | Descripción | Enlace a evidencias |
+|--------------|---------------|-------------|---------------------|
 | E2E-BASIC-01 | Inicio Exitoso de la Aplicación | Verifica que la aplicación se inicia correctamente sin crashes, con raíz de UI existente y sin errores en tiempo de inicialización. | 📦 [Evidencia](https://uniandes-my.sharepoint.com/:u:/g/personal/am_rodriguezs1_uniandes_edu_co1/ESkzjG_zHU5IjDqg1ZeUoY4B5ZKSEiy8wd-B5CWMd_2-Mg?e=lPwcDT) |
 | E2E-BASIC-02 | Navegación Entre Pestañas | Verifica que el usuario puede navegar entre diferentes secciones sin crashes y con interfaz respondiendo correctamente. | 📦 [Evidencia](https://uniandes-my.sharepoint.com/:u:/g/personal/am_rodriguezs1_uniandes_edu_co1/ESkzjG_zHU5IjDqg1ZeUoY4B5ZKSEiy8wd-B5CWMd_2-Mg?e=lPwcDT) |
 
