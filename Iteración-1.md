@@ -100,7 +100,7 @@ Se sigue la pirámide de pruebas (no el cono de helado):
 
 ---
 
-## 4. Resultados estrategia de pruebas
+## 4. Resultados estrategia de pruebas - Iteración I
 
 ### Lista de escenarios de pruebas
 
