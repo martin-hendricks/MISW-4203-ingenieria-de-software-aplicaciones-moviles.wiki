@@ -1,4 +1,4 @@
-## Resultado de las pruebas
+## Lista de escenarios de pruebas
 
 Durante esta semana se ejecutaron pruebas de extremo a extremo (E2E) sobre las funcionalidades escogidas en la estrategia de pruebas. Estas pruebas automatizadas fueron implementadas con Espresso 
 
@@ -32,3 +32,7 @@ Durante esta semana se ejecutaron pruebas de extremo a extremo (E2E) sobre las f
 | E2E-HU002-12 | Funcionalidad del Botón de Volver | Verifica que el botón de volver (icono flecha) es visible con descripción "Volver", ejecuta callback de navegación y es consistente en todos los estados. |  |
 | E2E-HU002-13 | Desplazamiento en Pantalla de Detalle | Verifica scroll fluido en detalle: elementos superiores visibles inicialmente, scroll funcional, elementos inferiores accesibles, toda información disponible. |  |
 | E2E-HU002-14 | Visualización Completa de Información | Verifica integralmente todas las secciones: header (nombre, artista), detalles (descripción, género, sello, fecha), canciones, comentarios, accesibilidad por scroll e información consistente. |  |
+
+## Incidencias detectadas
+
+Durante la revisión de los resultados se identificaron dos incidencias, relacionadas con problemas visuales, estas fueron relacionadas en la seccion de issues del repositorio con la etiqueta de **bug**
