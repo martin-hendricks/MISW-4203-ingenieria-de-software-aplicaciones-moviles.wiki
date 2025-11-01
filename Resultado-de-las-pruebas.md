@@ -1,6 +1,8 @@
 ## Lista de escenarios de pruebas
 
-Durante esta semana se ejecutaron pruebas de extremo a extremo (E2E) sobre las funcionalidades escogidas en la estrategia de pruebas. Estas pruebas automatizadas fueron implementadas con Espresso 
+Durante esta semana se ejecutaron pruebas de extremo a extremo (E2E) sobre las funcionalidades escogidas en la estrategia de pruebas. Estas pruebas automatizadas fueron implementadas con Espresso.
+
+**Nota**: Para la visualización de las evidencias es necesario que se descargue el archivo ZIP adjunto y se extraiga su contenido en la carpeta de su preferencia, una vez realizado esto puede navegar hasta el archivo index.html para la visualización. 
 
 | ID Escenario | Funcionalidad | Descripción | Enlace a evidencias |
 |--------------|---------------|-------------|---------------------|
