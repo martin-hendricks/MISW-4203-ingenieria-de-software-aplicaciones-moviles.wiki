@@ -18,6 +18,7 @@ Este archivo centraliza todos los entregables y artefactos del proyecto, organiz
 ## Iteración 1
 
 * [APK listo para instalar](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Listados-APK)
+* [Versión release de la App](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/tree/v1.0.0)
 
 * **Repositorio**
     * [README](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/blob/main/README.md)
