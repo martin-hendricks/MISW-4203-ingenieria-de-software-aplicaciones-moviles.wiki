@@ -99,8 +99,11 @@ Se sigue la pirámide de pruebas (no el cono de helado):
 | Semanas 7-8   | Iteración 3   | Pruebas unitarias para HUs 6, 7, 15, pruebas E2E de formularios, regresión completa  | HU06, HU07, HU15    |
 
 ---
+## 4. Casos de prueba detallados
+[Casos de prueba](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Escenarios-de-Prueba-E2E) 
+---
 
-## 4. Resultados estrategia de pruebas - Iteración I
+## 5. Resultados estrategia de pruebas - Iteración I
 
 ### Lista de escenarios de pruebas
 
