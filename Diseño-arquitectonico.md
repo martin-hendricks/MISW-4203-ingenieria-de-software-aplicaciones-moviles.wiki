@@ -8,5 +8,5 @@
 ### Diagrama de paquetes
 ![Paquetes movlies](https://github.com/user-attachments/assets/31aacd10-ab9c-4791-a860-5a438aafd30a)
 
-
 ### Diagrama de componentes
+![Componentes](https://github.com/user-attachments/assets/df275bcd-8132-460f-8c54-528aeff5fcde)
