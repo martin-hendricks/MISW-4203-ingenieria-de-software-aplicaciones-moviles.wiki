@@ -157,7 +157,10 @@ Durante esta semana se ejecutaron pruebas de extremo a extremo (E2E) sobre las f
 Durante la revisión de los resultados se identificaron dos incidencias relacionadas con problemas visuales, se pueden encontrar en la sección de issues del repositorio con la etiqueta de **[bug](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/issues?q=is%3Aissue%20%20label%3Abug)**
 
 
+# Retrospectiva
+<img width="1453" height="546" alt="image" src="https://github.com/user-attachments/assets/b9b8b2dd-7e31-4f40-b785-786d37b017ea" />
 
+Una vez concluida la iteración número 1 y con base a los aspectos de mejorar y compromisos realizados por el equipo en la fase de inception se lograron cumplir los hitos propuestos durante esta fase del proyecto. Las reuniones planificadas al inicio de la semana han sido un gran acierto para la organización y delegación de las actividades así mismo la revisión de los cambios que se van a integrar a la aplicación que suelen hacerse a lo largo de la semana en los puntos de control que se tienen programados. Por otro lado, en esta iteración el equipo tuvo la ausencia de un integrante del equipo que por causas desconocidas no se volvió a sumar en las actividades habituales de planificación y desarrollo.
 
 
 > **Nota:** Este documento puede ser adaptado como plantilla para futuras estrategias de pruebas en proyectos Android con arquitectura MVVM y enfoque en Espresso.
