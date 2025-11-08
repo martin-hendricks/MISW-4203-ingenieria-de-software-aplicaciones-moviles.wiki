@@ -159,7 +159,7 @@ Durante la revisión de los resultados se identificaron dos incidencias relacion
 
 # Retrospectiva
 <img width="1453" height="546" alt="image" src="https://github.com/user-attachments/assets/b9b8b2dd-7e31-4f40-b785-786d37b017ea" />
-
+[Miro](https://miro.com/app/board/uXjVJudRZSk=/?share_link_id=708638862383)
 Una vez concluida la iteración número 1 y con base a los aspectos de mejorar y compromisos realizados por el equipo en la fase de inception se lograron cumplir los hitos propuestos durante esta fase del proyecto. Las reuniones planificadas al inicio de la semana han sido un gran acierto para la organización y delegación de las actividades así mismo la revisión de los cambios que se van a integrar a la aplicación que suelen hacerse a lo largo de la semana en los puntos de control que se tienen programados. Por otro lado, en esta iteración el equipo tuvo la ausencia de un integrante del equipo que por causas desconocidas no se volvió a sumar en las actividades habituales de planificación y desarrollo.
 
 
