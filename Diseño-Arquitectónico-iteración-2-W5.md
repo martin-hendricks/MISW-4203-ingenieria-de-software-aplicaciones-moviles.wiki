@@ -9,6 +9,6 @@
 <img width="1800" height="662" alt="image" src="https://github.com/user-attachments/assets/0b30d658-7042-46ec-a190-4676ccc5a02d" />
 
 ### Diagrama de componentes
-<img width="2901" height="1181" alt="image" src="https://github.com/user-attachments/assets/d297bb9d-3bab-4263-ae7e-07f1b3698815" />
+<img width="2301" height="600" alt="image" src="https://github.com/user-attachments/assets/d297bb9d-3bab-4263-ae7e-07f1b3698815" />
 
 
