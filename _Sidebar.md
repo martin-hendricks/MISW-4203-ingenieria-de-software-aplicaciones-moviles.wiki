@@ -69,4 +69,3 @@ Este archivo centraliza todos los entregables y artefactos del proyecto, organiz
         * [Reportes de defectos]()
         * [Análisis de desempeño]()
     * [Código de la app con las 8 historias de usuario]()
-* **Retrospectiva**
