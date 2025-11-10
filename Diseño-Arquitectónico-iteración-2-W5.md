@@ -11,5 +11,6 @@
 
 
 ### Diagrama de componentes
-<img width="720" height="293" alt="image" src="https://github.com/user-attachments/assets/c6ed527d-6046-4fe2-bced-e1277f860d62" />
+<img width="2901" height="1181" alt="image" src="https://github.com/user-attachments/assets/d297bb9d-3bab-4263-ae7e-07f1b3698815" />
+
 
