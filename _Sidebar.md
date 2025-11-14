@@ -45,13 +45,15 @@ Este archivo centraliza todos los entregables y artefactos del proyecto, organiz
 * 5 historias de usuario implementadas
     * [Diseño arquitectónico](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Dise%C3%B1o-Arquitect%C3%B3nico-iteraci%C3%B3n-2-W5)
     * [Estrategia de pruebas]()
-    * **Artefactos de prueba**
-        * [Inventario]()
-        * [Script / Casos de prueba en Espresso]()
-        * [Reportes de defectos]()
-        * [Análisis de desempeño]()
+    * [Reflexión de la estimación de la iteración 1]()
+    * [Gráfica de velocidad de la iteración 1]()
+    * [Micro-optimizaciones realizadas]()
+    * [Perfilamiento de la app]()
+    * [Casos de prueba en Espresso]()
+    * [Reportes de defectos]()
+    * [Resultado de las pruebas]()
     * [Código de la app con las historias de usuario seleccionadas]()
-* **Retrospectiva**
+    * [Link retrospectiva]()
 
 ---
 
