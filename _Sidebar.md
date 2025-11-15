@@ -44,7 +44,7 @@ Este archivo centraliza todos los entregables y artefactos del proyecto, organiz
 * [APK listo para instalar](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Listados-APK)
 * 5 historias de usuario implementadas
     * [Diseño arquitectónico](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Dise%C3%B1o-Arquitect%C3%B3nico-iteraci%C3%B3n-2-W5)
-    * [Estrategia de pruebas](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Iteraci%C3%B3n-2#estrategia-de-pruebas---aplicaci%C3%B3n-vinilos-android)
+    * [Estrategia de pruebas](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Iteraci%C3%B3n-2)
     * [Reflexión de la estimación de la iteración 1]()
     * [Gráfica de velocidad de la iteración 1](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Gr%C3%A1fica-Iteraci%C3%B3n-1)
     * [Micro-optimizaciones realizadas](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Micro%E2%80%90Optimizaciones-Realizadas)
