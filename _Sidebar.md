@@ -49,7 +49,7 @@ Este archivo centraliza todos los entregables y artefactos del proyecto, organiz
     * [Gráfica de velocidad de la iteración 1]()
     * [Micro-optimizaciones realizadas](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Micro%E2%80%90Optimizaciones-Realizadas)
     * [Perfilamiento de la app](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Perfilamiento-de-la-App)
-    * [Corrutinas]()
+    * [Corrutinas](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Corrutinas)
     * [Implementación Cache]()
     * [Casos de prueba en Espresso](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Escenarios-de-Prueba-E2E)
     * [Reportes de defectos]()
