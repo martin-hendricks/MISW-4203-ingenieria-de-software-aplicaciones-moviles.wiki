@@ -498,7 +498,7 @@
 
 ---
 
-## HU03: Consultar listado de artistas
+# HU03: Consultar listado de artistas
 
 ### Escenarios de Prueba E2E-HU003-01: Carga Exitosa del Listado de Artistas
 **Descripción:** Verifica que el listado de artistas se carga y muestra correctamente cuando el servicio API responde exitosamente utilizando corrutinas.
@@ -526,7 +526,7 @@
 
 ---
 
-## HU04: Consultar información detallada de un artista
+# HU04: Consultar información detallada de un artista
 
 ### Escenarios de Prueba E2E-HU004-01: Navegación y Carga de Detalle de Artista
 **Descripción:** Verifica la navegación desde el listado al detalle de artista y la carga correcta de información detallada.
@@ -554,7 +554,7 @@
 
 ---
 
-## HU05: Consultar listado de coleccionistas
+# HU05: Consultar listado de coleccionistas
 
 ### Escenarios de Prueba E2E-HU005-01: Carga Exitosa del Catálogo de Coleccionistas
 **Descripción:** Verifica que el listado de coleccionistas se carga correctamente desde el API utilizando el patrón de dispatchers.
