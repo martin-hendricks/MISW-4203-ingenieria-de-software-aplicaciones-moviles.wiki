@@ -11,7 +11,7 @@
 
 [HU005 - Consultar Listado de Coleccionistas](#hu005---consultar-listado-de-coleccionistas)
 
-[HU005 - Consultar Listado de Coleccionistas](#hu006---consultar-información-detallada-de-coleccionista)
+[HU006 - Consultar la información detallada de coleccionista](#hu006---consultar-información-detallada-de-coleccionista)
 
 # HU001 - Consultar Catálogo de Álbumes
 ## Escenarios de Pruebas E2E
