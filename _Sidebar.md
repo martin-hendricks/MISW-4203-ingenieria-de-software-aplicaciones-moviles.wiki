@@ -46,7 +46,7 @@ Este archivo centraliza todos los entregables y artefactos del proyecto, organiz
     * [Diseño arquitectónico](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Dise%C3%B1o-Arquitect%C3%B3nico-iteraci%C3%B3n-2-W5)
     * [Estrategia de pruebas]()
     * [Reflexión de la estimación de la iteración 1]()
-    * [Gráfica de velocidad de la iteración 1]()
+    * [Gráfica de velocidad de la iteración 1](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Gr%C3%A1fica-Iteraci%C3%B3n-1)
     * [Micro-optimizaciones realizadas](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Micro%E2%80%90Optimizaciones-Realizadas)
     * [Perfilamiento de la app](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Perfilamiento-de-la-App)
     * [Corrutinas](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Corrutinas)
