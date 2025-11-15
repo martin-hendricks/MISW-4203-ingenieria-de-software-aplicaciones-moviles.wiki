@@ -10,7 +10,6 @@
 [HU004 - Consultar Información Detallada de un Artista](#hu004---consultar-información-detallada-de-un-artista)
 
 [HU005 - Consultar Listado de Coleccionistas](#hu005---consultar-listado-de-coleccionistas)
----
 
 # HU001 - Consultar Catálogo de Álbumes
 ## Escenarios de Pruebas E2E
