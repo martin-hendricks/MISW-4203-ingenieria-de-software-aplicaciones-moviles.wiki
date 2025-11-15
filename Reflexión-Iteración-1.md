@@ -2,7 +2,7 @@
 
 La primera iteración en un proyecto como este nunca se trata solo de entregar funcionalidad. Se trata de construir la plataforma sobre la cual se desarrollará el resto de la aplicación.
 
-Nuestro equipo logró tres cosas fundamentales:
+Aunque por motivos desconocidos tuvimos perdida de un miembro del equipo y tuvimos que reasignar tareas, nuestro equipo conformado por tres integrantes logró tres cosas fundamentales:
 
 ## 1. La Arquitectura MVVM.
 
