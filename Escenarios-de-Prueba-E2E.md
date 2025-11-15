@@ -498,3 +498,98 @@
 
 ---
 
+
+## HU03: Consultar listado de artistas
+
+### Escenarios de Prueba E2E-HU003-01: Carga Exitosa del Listado de Artistas
+**Descripción: ** Verifica que el listado de artistas se carga y muestra correctamente cuando el servicio API responde exitosamente utilizando corrutinas.
+
+**Validaciones:**
+- Se muestra el título "Artistas" en la interfaz
+- Los artistas se cargan de forma asíncrona y se visualizan con información completa (nombre, imagen, género, descripción)
+- La barra de navegación inferior está presente y funcional
+- Los datos mostrados coinciden con la respuesta del API REST
+- Se maneja correctamente el estado de carga (loading spinner)
+- La lista se actualiza correctamente tras la respuesta del dispatcher IO
+
+**Método de prueba:** `testSuccessfulArtistListLoading()`
+
+### Escenarios de Prueba E2E-HU003-02: Error de Conectividad en Listado de Artistas
+**Descripción:** Verifica el manejo de errores cuando falla la conexión con el API de artistas.
+
+**Validaciones:**
+- Se muestra un mensaje de error de conectividad específico
+- Se presenta un botón "Reintentar" funcional
+- La aplicación no se cierra inesperadamente
+- Se mantiene la estructura de navegación inferior
+
+**Método de prueba: ** `testArtistListNetworkError()`
+
+---
+
+## HU04: Consultar información detallada de un artista
+
+### Escenarios de Prueba E2E-HU004-01: Navegación y Carga de Detalle de Artista
+**Descripción: ** Verifica la navegación desde el listado al detalle de artista y la carga correcta de información detallada.
+
+**Validaciones: **
+- Al tocar un artista del listado, navega correctamente al detalle
+- Se carga la información completa del artista (biografía, álbumes, fecha de creación)
+- La imagen del artista se renderiza correctamente
+- Los álbumes asociados se muestran en formato lista/grid
+- El botón de retroceso funciona correctamente
+- Se maneja el estado de carga durante la transición
+
+**Método de prueba:** `testArtistDetailNavigation()`
+
+### Escenarios de Prueba E2E-HU004-02: Error en Carga de Detalle Específico
+**Descripción: ** Verifica el comportamiento cuando el API falla al cargar detalles de un artista específico.
+
+**Validaciones: **
+- Se muestra un mensaje de error contextual
+- La navegación de retorno permanece disponible
+- Se ofrece opción de reintento
+- No se muestran datos parciales o inconsistentes
+
+**Método de prueba: ** `testArtistDetailLoadingFailure()`
+
+---
+
+## HU05: Consultar listado de coleccionistas
+
+### Escenarios de Prueba E2E-HU005-01: Carga Exitosa del Catálogo de Coleccionistas
+**Descripción: ** Verifica que el listado de coleccionistas se carga correctamente desde el API utilizando el patrón de dispatchers.
+
+**Validaciones: **
+- Se muestra el título "Coleccionistas" en la interfaz
+- Los coleccionistas se cargan asincrónicamente con información completa (nombre, email, teléfono)
+- La navegación inferior permanece accesible
+- Los datos coinciden con la respuesta del servicio REST
+- Se implementa scroll infinito o paginación si aplica
+- Se maneja correctamente el dispatcher para operaciones de red
+
+**Método de prueba:** `testSuccessfulCollectorListLoading()`
+
+### Escenarios de Prueba E2E-HU005-02: Manejo de Lista Vacía de Coleccionistas
+**Descripción:** Verifica el comportamiento cuando la respuesta del API retorna una lista vacía de coleccionistas.
+
+**Validaciones:**
+- Se muestra un estado vacío con mensaje apropiado
+- Se mantiene la consistencia de la interfaz
+- La navegación inferior sigue siendo funcional
+- No se muestran elementos de carga indefinidamente
+
+**Método de prueba:** `testEmptyCollectorListState()`
+
+### Escenarios de Prueba E2E-HU005-03: Error de Tiempo de Espera en Coleccionistas
+**Descripción:** Verifica el manejo de timeouts en la carga de coleccionistas.
+
+**Validaciones:**
+- Se detecta y maneja correctamente el timeout de red
+- Se muestra mensaje de error específico para timeout
+- Se proporciona opción de reintento
+- La aplicación mantiene estabilidad tras el error
+
+**Método de prueba:** `testCollectorListTimeout()`
+
+
