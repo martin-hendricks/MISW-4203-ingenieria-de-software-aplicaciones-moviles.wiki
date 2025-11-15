@@ -504,10 +504,19 @@
 6. **Contenido largo:** ✓ Manejado con scroll funcional
 
 ---
-
-# HU03: Consultar listado de artistas
+# HU003 - Consultar Listado de Artistas
 ## Escenarios de Pruebas E2E
-### Escenarios de Prueba E2E-HU003-01: Carga Exitosa del Listado de Artistas
+
+### Historia de Usuario
+**Como** usuario visitante  
+**Quiero** consultar el listado de artistas  
+**Para** descubrir nuevos talentos y explorar su información
+
+---
+
+## Escenarios de Prueba
+
+### E2E-HU003-01: Carga Exitosa del Listado de Artistas
 **Descripción:** Verifica que el listado de artistas se carga y muestra correctamente cuando el servicio API responde exitosamente utilizando corrutinas.
 
 **Validaciones:**
@@ -520,7 +529,9 @@
 
 **Método de prueba:** `testSuccessfulArtistListLoading()`
 
-### Escenarios de Prueba E2E-HU003-02: Error de Conectividad en Listado de Artistas
+---
+
+### E2E-HU003-02: Error de Conectividad en Listado de Artistas
 **Descripción:** Verifica el manejo de errores cuando falla la conexión con el API de artistas.
 
 **Validaciones:**
@@ -533,9 +544,19 @@
 
 ---
 
-# HU04: Consultar información detallada de un artista
+# HU004 - Consultar Información Detallada de un Artista
+## Escenarios de Pruebas E2E
 
-### Escenarios de Prueba E2E-HU004-01: Navegación y Carga de Detalle de Artista
+### Historia de Usuario
+**Como** usuario interesado en un artista  
+**Quiero** ver su información detallada  
+**Para** conocer más sobre su trayectoria y obras
+
+---
+
+## Escenarios de Prueba
+
+### E2E-HU004-01: Navegación y Carga de Detalle de Artista
 **Descripción:** Verifica la navegación desde el listado al detalle de artista y la carga correcta de información detallada.
 
 **Validaciones:**
@@ -548,7 +569,9 @@
 
 **Método de prueba:** `testArtistDetailNavigation()`
 
-### Escenarios de Prueba E2E-HU004-02: Error en Carga de Detalle Específico
+---
+
+### E2E-HU004-02: Error en Carga de Detalle Específico
 **Descripción:** Verifica el comportamiento cuando el API falla al cargar detalles de un artista específico.
 
 **Validaciones:**
@@ -561,9 +584,19 @@
 
 ---
 
-# HU05: Consultar listado de coleccionistas
+# HU005 - Consultar Listado de Coleccionistas
 ## Escenarios de Pruebas E2E
-### Escenarios de Prueba E2E-HU005-01: Carga Exitosa del Catálogo de Coleccionistas
+
+### Historia de Usuario
+**Como** usuario curioso por la comunidad  
+**Quiero** consultar el listado de coleccionistas  
+**Para** conocer quiénes forman parte y cómo contactarlos
+
+---
+
+## Escenarios de Prueba
+
+### E2E-HU005-01: Carga Exitosa del Catálogo de Coleccionistas
 **Descripción:** Verifica que el listado de coleccionistas se carga correctamente desde el API utilizando el patrón de dispatchers.
 
 **Validaciones:**
@@ -576,7 +609,9 @@
 
 **Método de prueba:** `testSuccessfulCollectorListLoading()`
 
-### Escenarios de Prueba E2E-HU005-02: Manejo de Lista Vacía de Coleccionistas
+---
+
+### E2E-HU005-02: Manejo de Lista Vacía de Coleccionistas
 **Descripción:** Verifica el comportamiento cuando la respuesta del API retorna una lista vacía de coleccionistas.
 
 **Validaciones:**
@@ -587,7 +622,9 @@
 
 **Método de prueba:** `testEmptyCollectorListState()`
 
-### Escenarios de Prueba E2E-HU005-03: Error de Tiempo de Espera en Coleccionistas
+---
+
+### E2E-HU005-03: Error de Tiempo de Espera en Coleccionistas
 **Descripción:** Verifica el manejo de timeouts en la carga de coleccionistas.
 
 **Validaciones:**
