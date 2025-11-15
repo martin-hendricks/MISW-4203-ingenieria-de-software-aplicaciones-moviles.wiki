@@ -11,6 +11,8 @@
 
 [HU005 - Consultar Listado de Coleccionistas](#hu005---consultar-listado-de-coleccionistas)
 
+[HU005 - Consultar Listado de Coleccionistas](#hu006---consultar-información-detallada-de-coleccionista)
+
 # HU001 - Consultar Catálogo de Álbumes
 ## Escenarios de Pruebas E2E
 
@@ -636,3 +638,84 @@
 - La aplicación mantiene estabilidad tras el error
 
 **Método de prueba:** `testCollectorListTimeout()`
+
+# HU006 - Consultar Información Detallada de Coleccionista
+
+## Escenarios de Pruebas E2E
+
+### Historia de Usuario
+Como usuario visitante  
+Quiero ver el detalle de un coleccionista  
+Para conocer sus gustos musicales.
+
+## Escenarios de Prueba
+
+### E2E-HU006-01: Carga Exitosa del Detalle de Coleccionista
+**Descripción:** Verifica que el detalle del coleccionista se carga y muestra correctamente cuando el servicio responde exitosamente.
+
+**Validaciones:**
+- Se muestra el título "Detalles del Coleccionista"
+- La información del coleccionista es visible (foto, nombre, email)
+- Los detalles específicos están presentes (información personal, teléfono)
+- La sección de álbumes favoritos está visible
+- La sección de artistas favoritos está visible
+- Los datos coinciden con la respuesta del API
+- La navegación desde la lista al detalle funciona correctamente
+
+**Método de prueba:** `testSuccessfulCollectorDetailLoading()`
+
+**Archivo:** `CollectorDetailE2ETest.kt:89-145`
+
+### E2E-HU006-02: Visualización del Estado de Carga
+**Descripción:** Verifica que se muestra un indicador visual mientras se carga el detalle del coleccionista.
+
+**Validaciones:**
+- Se muestra un indicador de carga circular
+- Se muestra el texto "Cargando coleccionista..."
+- El indicador es visible antes de que aparezcan los datos
+- El botón de volver permanece visible durante la carga
+
+**Método de prueba:** `testLoadingStateDisplay()`
+
+**Archivo:** `CollectorDetailE2ETest.kt:151-176`
+
+### E2E-HU006-03: Manejo de Error de Red
+**Descripción:** Verifica el comportamiento cuando ocurre un error de red al cargar el detalle del coleccionista.
+
+**Validaciones:**
+- Se muestra mensaje de error "Error al cargar coleccionista"
+- Se muestra botón "Reintentar"
+- El botón de volver sigue funcionando
+- Al presionar "Reintentar" se vuelve a intentar la carga
+
+**Método de prueba:** `testNetworkErrorHandling()`
+
+**Archivo:** `CollectorDetailE2ETest.kt:182-208`
+
+### E2E-HU006-04: Navegación desde Lista de Coleccionistas
+**Descripción:** Verifica que al seleccionar un coleccionista de la lista se navega correctamente a su pantalla de detalle.
+
+**Validaciones:**
+- Al hacer tap en un coleccionista se abre la pantalla de detalle
+- Se pasa el ID correcto del coleccionista
+- La transición de pantalla es suave
+- El botón de volver regresa a la lista de coleccionistas
+
+**Método de prueba:** `testNavigationFromCollectorList()`
+
+**Archivo:** `CollectorDetailE2ETest.kt:214-240`
+
+### E2E-HU006-05: Validación de Información Completa del Coleccionista
+**Descripción:** Verifica que todos los datos del coleccionista se muestran correctamente en la pantalla de detalle.
+
+**Validaciones:**
+- Nombre del coleccionista visible
+- Email del coleccionista visible
+- Teléfono del coleccionista visible
+- Lista de álbumes favoritos visible con nombres
+- Lista de artistas favoritos visible con nombres
+- Formato correcto de todos los campos de texto
+
+**Método de prueba:** `testCompleteCollectorDataValidation()`
+
+**Archivo:** `CollectorDetailE2ETest.kt:246-272`
