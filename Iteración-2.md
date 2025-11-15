@@ -1,7 +1,7 @@
 ## Iteración 2
 
 
-
+## Diseño arquitectonico
 
 ## Resultado de pruebas
 
