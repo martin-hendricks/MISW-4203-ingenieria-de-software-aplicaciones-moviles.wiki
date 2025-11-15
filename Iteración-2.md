@@ -224,3 +224,4 @@ Se realizo análisis de desempeño con el perfilamiento de la app, se tuvieron e
 ## Incidencias detectadas
 
 Durante la ejecución de las pruebas y la revisión de los resultados no se identificaron incidencias para esta iteración, por otro lado, se corrigieron las incidencias reportadas en la iteración anterior. 
+Link a los [Issues](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/issues?q=is%3Aissue%20state%3Aclosed%20label%3Abug)
