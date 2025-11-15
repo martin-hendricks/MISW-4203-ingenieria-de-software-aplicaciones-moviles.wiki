@@ -498,11 +498,10 @@
 
 ---
 
-
 ## HU03: Consultar listado de artistas
 
 ### Escenarios de Prueba E2E-HU003-01: Carga Exitosa del Listado de Artistas
-**Descripción: ** Verifica que el listado de artistas se carga y muestra correctamente cuando el servicio API responde exitosamente utilizando corrutinas.
+**Descripción:** Verifica que el listado de artistas se carga y muestra correctamente cuando el servicio API responde exitosamente utilizando corrutinas.
 
 **Validaciones:**
 - Se muestra el título "Artistas" en la interfaz
@@ -523,16 +522,16 @@
 - La aplicación no se cierra inesperadamente
 - Se mantiene la estructura de navegación inferior
 
-**Método de prueba: ** `testArtistListNetworkError()`
+**Método de prueba:** `testArtistListNetworkError()`
 
 ---
 
 ## HU04: Consultar información detallada de un artista
 
 ### Escenarios de Prueba E2E-HU004-01: Navegación y Carga de Detalle de Artista
-**Descripción: ** Verifica la navegación desde el listado al detalle de artista y la carga correcta de información detallada.
+**Descripción:** Verifica la navegación desde el listado al detalle de artista y la carga correcta de información detallada.
 
-**Validaciones: **
+**Validaciones:**
 - Al tocar un artista del listado, navega correctamente al detalle
 - Se carga la información completa del artista (biografía, álbumes, fecha de creación)
 - La imagen del artista se renderiza correctamente
@@ -543,24 +542,24 @@
 **Método de prueba:** `testArtistDetailNavigation()`
 
 ### Escenarios de Prueba E2E-HU004-02: Error en Carga de Detalle Específico
-**Descripción: ** Verifica el comportamiento cuando el API falla al cargar detalles de un artista específico.
+**Descripción:** Verifica el comportamiento cuando el API falla al cargar detalles de un artista específico.
 
-**Validaciones: **
+**Validaciones:**
 - Se muestra un mensaje de error contextual
 - La navegación de retorno permanece disponible
 - Se ofrece opción de reintento
 - No se muestran datos parciales o inconsistentes
 
-**Método de prueba: ** `testArtistDetailLoadingFailure()`
+**Método de prueba:** `testArtistDetailLoadingFailure()`
 
 ---
 
 ## HU05: Consultar listado de coleccionistas
 
 ### Escenarios de Prueba E2E-HU005-01: Carga Exitosa del Catálogo de Coleccionistas
-**Descripción: ** Verifica que el listado de coleccionistas se carga correctamente desde el API utilizando el patrón de dispatchers.
+**Descripción:** Verifica que el listado de coleccionistas se carga correctamente desde el API utilizando el patrón de dispatchers.
 
-**Validaciones: **
+**Validaciones:**
 - Se muestra el título "Coleccionistas" en la interfaz
 - Los coleccionistas se cargan asincrónicamente con información completa (nombre, email, teléfono)
 - La navegación inferior permanece accesible
@@ -591,5 +590,3 @@
 - La aplicación mantiene estabilidad tras el error
 
 **Método de prueba:** `testCollectorListTimeout()`
-
-
