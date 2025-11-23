@@ -60,7 +60,7 @@ Este archivo centraliza todos los entregables y artefactos del proyecto, organiz
 ---
 
 ## Iteración 3
-* [Link retrospectiva Iteración 2](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Iteraci%C3%B3n-2#retrospectiva-iteraci%C3%B3n-2)
+* [Link retrospectiva]()
 * [APK listo para instalar](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Listados-APK)
 * **8 historias de usuario implementadas**
     * [Diseño arquitectónico]()
