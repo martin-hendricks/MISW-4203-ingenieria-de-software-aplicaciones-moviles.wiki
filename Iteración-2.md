@@ -228,5 +228,7 @@ Durante la ejecución de las pruebas y la revisión de los resultados no se iden
 Link a los [Issues](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/issues?q=is%3Aissue%20state%3Aclosed%20label%3Abug)
 
 ## Retrospectiva iteración 2
+<img width="1063" height="757" alt="image" src="https://github.com/user-attachments/assets/468a7875-5737-47db-bd40-254ba15444a0" />
+<img width="1038" height="588" alt="image" src="https://github.com/user-attachments/assets/6b79faae-382f-4089-8919-5959074b2c1d" />
 
-Retrospectiva
+
