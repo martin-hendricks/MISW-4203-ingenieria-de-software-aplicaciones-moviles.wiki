@@ -55,7 +55,7 @@ Este archivo centraliza todos los entregables y artefactos del proyecto, organiz
     * [Reportes de defectos](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Issues-Encontrados)
     * [Resultado de las pruebas](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Iteraci%C3%B3n-2#6-resultados-estrategia-de-pruebas---iteraci%C3%B3n-ii)
     * [Código de la app con las historias de usuario seleccionadas](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/tree/v2.0.0)
-    
+    * [Retrospectiva0]()
 
 ---
 
