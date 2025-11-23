@@ -55,16 +55,18 @@ Este archivo centraliza todos los entregables y artefactos del proyecto, organiz
     * [Reportes de defectos](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Issues-Encontrados)
     * [Resultado de las pruebas](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Iteraci%C3%B3n-2#6-resultados-estrategia-de-pruebas---iteraci%C3%B3n-ii)
     * [Código de la app con las historias de usuario seleccionadas](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/tree/v2.0.0)
-* **Retrospectiva**
+* **Retrospectiva Iteración 2**
     * [Retrospectiva](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Iteraci%C3%B3n-2#retrospectiva-iteraci%C3%B3n-2)
 
 ---
 
 ## Iteración 3
-* [Link retrospectiva]()
+* **Retrospectiva Iteración 2**
+    * [Retrospectiva](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Iteraci%C3%B3n-2#retrospectiva-iteraci%C3%B3n-2)
+* [Link retrospectiva Iteración 3]()
 * [APK listo para instalar](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Listados-APK)
 * **8 historias de usuario implementadas**
-    * [Diseño arquitectónico]()
+    * [Diseño arquitectónico](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Dise%C3%B1o-Arquitect%C3%B3nico-iteraci%C3%B3n-2-W5)
     * [Estrategia de pruebas]()
     * **Artefactos de prueba**)
         * [Inventario]()
