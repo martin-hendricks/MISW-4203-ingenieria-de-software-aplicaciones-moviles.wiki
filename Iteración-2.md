@@ -231,4 +231,7 @@ Link a los [Issues](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-
 <img width="1063" height="757" alt="image" src="https://github.com/user-attachments/assets/468a7875-5737-47db-bd40-254ba15444a0" />
 <img width="1038" height="588" alt="image" src="https://github.com/user-attachments/assets/6b79faae-382f-4089-8919-5959074b2c1d" />
 
+En la iteración numero 2 tuvimos mejoras considerables con relación a la iteración anterior, en esta fase del proyecto se logro incluir una HU adicional a la planificada dentro del sprint gracias a el esfuerzo y dedicación del equipo. En cuanto a los aspectos de mejora acordamos el refinamiento de los diagramas de arquitectura para que el diseño quede mas detallado y acorde a lo solicitado en el proyecto, también ahondar en el uso de las herramientas de profiling que nos permitirán tener una aplicación con mejor desempeño.
+
+Se recalca la dedicación y colaboración del equipo que siempre esta dispuesto apoyarse mutuamente cuando se presenta algún tipo de inconveniente que pueda impedir el éxito de las actividades.
 
