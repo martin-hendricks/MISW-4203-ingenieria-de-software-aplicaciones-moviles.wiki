@@ -67,7 +67,7 @@ Este archivo centraliza todos los entregables y artefactos del proyecto, organiz
 * [APK listo para instalar](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Listados-APK)
 * **8 historias de usuario implementadas**
     * [Diseño arquitectónico](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Dise%C3%B1o-arquitectonico)
-    * [Estrategia de pruebas]()
+    * [Estrategia de pruebas](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Iteraci%C3%B3n-3)
     * **Artefactos de prueba**
         * [Inventario](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Escenarios-de-Prueba-E2E)
         * [Script / Casos de prueba en Espresso]()
