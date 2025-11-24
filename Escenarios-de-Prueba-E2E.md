@@ -14,8 +14,9 @@
 [HU006 - Consultar la información detallada de coleccionista](#hu006---consultar-información-detallada-de-coleccionista)
 
 ** Iteración 3
-[HU007 - Crear álbum ]
-[HU015 - Agregar álbum a un artista]
+[HU007 - Crear álbum]()
+
+[HU015 - Agregar álbum a un artista]()
 
 
 # HU001 - Consultar Catálogo de Álbumes
@@ -724,3 +725,8 @@ Para conocer sus gustos musicales.
 **Método de prueba:** `testCompleteCollectorDataValidation()`
 
 **Archivo:** `CollectorDetailE2ETest.kt:246-272`
+
+# HU007 - Crear álbum
+
+
+# HU015 - Asociar álbum a un artista
