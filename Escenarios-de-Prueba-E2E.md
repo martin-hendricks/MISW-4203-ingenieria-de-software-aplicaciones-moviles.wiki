@@ -14,6 +14,7 @@
 [HU006 - Consultar la información detallada de coleccionista](#hu006---consultar-información-detallada-de-coleccionista)
 
 ** Iteración 3
+
 [HU007 - Crear álbum]()
 
 [HU015 - Agregar álbum a un artista]()
