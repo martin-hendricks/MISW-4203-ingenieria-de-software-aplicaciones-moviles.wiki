@@ -2,11 +2,12 @@
 
 ## Diseño arquitectónico:
 ### Arquitectura utilizada: MVVM
-### Diagrama de clases
-![Class Diagram - Vinilos](https://github.com/user-attachments/assets/9184c3b9-8309-4373-b10d-d1ad04bd1cf5)
+### Diagrama de Clases
+![Clases](https://github.com/user-attachments/assets/4f30ca7c-9a0f-4002-b347-84567d0d6dad)
 
 ### Diagrama de paquetes
-![Paquetes movlies](https://github.com/user-attachments/assets/31aacd10-ab9c-4791-a860-5a438aafd30a)
+![Paquetes_Iteracion_II](https://github.com/user-attachments/assets/3f037c36-f947-43cc-82bc-0d5707c28369)
+
 
 ### Diagrama de componentes
-![Componentes](https://github.com/user-attachments/assets/df275bcd-8132-460f-8c54-528aeff5fcde)
+![Componentes](https://github.com/user-attachments/assets/63639737-5bd7-4e33-b300-24bc237d809e)
