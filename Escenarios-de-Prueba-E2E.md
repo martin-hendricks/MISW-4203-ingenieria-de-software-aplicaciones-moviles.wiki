@@ -729,5 +729,24 @@ Para conocer sus gustos musicales.
 
 # HU007 - Crear álbum
 
+## Escenarios de Pruebas E2E
+
+### Historia de Usuario
+
+**Como** coleccionista
+
+**Quiero** agregar un álbum al listado
+
+**Para** escoger los que más me interesan
 
 # HU015 - Asociar álbum a un artista
+
+## Escenarios de Pruebas E2E
+
+### Historia de Usuario
+
+**Como** coleccionista
+
+**Quiero** agregar un álbum a un artista
+
+**Para** actualizar su información
