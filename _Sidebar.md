@@ -69,7 +69,7 @@ Este archivo centraliza todos los entregables y artefactos del proyecto, organiz
     * [Diseño arquitectónico](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Dise%C3%B1o-Arquitect%C3%B3nico-iteraci%C3%B3n-2-W5)
     * [Estrategia de pruebas]()
     * **Artefactos de prueba**
-        * [Inventario]()
+        * [Inventario](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Escenarios-de-Prueba-E2E)
         * [Script / Casos de prueba en Espresso]()
         * [Pruebas de reconocimiento aleatorias y de exploración sistemática]()
         * [Revisión de accesibilidad]()
