@@ -1,15 +1,17 @@
 # Pruebas Exploratorias TestLab Firebase
 
-Estrategia Aplicada
-Se realizaron pruebas exploratorias en Firebase Test Lab utilizando dispositivos Google Pixel 5 para validar la aplicación en un entorno de dispositivos reales. La estrategia implementada incluyó:
-Dispositivo objetivo: Google Pixel 5 con diferentes versiones de Android para detectar problemas específicos de hardware y software en este modelo.
-Escenarios exploratorios: Navegación por las pantallas principales (Álbumes, Artistas, Coleccionistas, Perfil), interacción con elementos interactivos y validación de flujos críticos de usuario.
-Validación de accesibilidad: Verificación de contraste de colores, tamaño de elementos interactivos y compatibilidad con lectores de pantalla en el Pixel 5.
-Rendimiento: Medición de tiempos de carga, uso de memoria y fluidez de la interfaz en el dispositivo.
-Resultados Obtenidos
-La aplicación se ejecutó correctamente en el Google Pixel 5.
-No se detectaron crashes durante las sesiones exploratorias.
-Los flujos principales funcionaron como se esperaba en el dispositivo.
+Se realizaron pruebas exploratorias en Firebase Test Lab utilizando dispositivos **Google Pixel 5** para validar la aplicación en un entorno de dispositivos reales. La estrategia implementada incluyó:
+
+- **Dispositivo objetivo**: Google Pixel 5 con diferentes versiones de Android para detectar problemas específicos de hardware y software en este modelo.
+- **Escenarios exploratorios**: Navegación por las pantallas principales (Álbumes, Artistas, Coleccionistas, Perfil), interacción con elementos interactivos y validación de flujos críticos de usuario.
+- **Validación de accesibilidad**: Verificación de contraste de colores, tamaño de elementos interactivos y compatibilidad con lectores de pantalla en el Pixel 5.
+- **Rendimiento**: Medición de tiempos de carga, uso de memoria y fluidez de la interfaz en el dispositivo.
+
+### Resultados Obtenidos
+
+- La aplicación se ejecutó correctamente en el **Google Pixel 5**.
+- No se detectaron crashes durante las sesiones exploratorias.
+- Los flujos principales funcionaron como se esperaba en el dispositivo.
 
 
 <img width="1638" height="406" alt="image" src="https://github.com/user-attachments/assets/98c1a625-3d4b-414a-8a7e-f389eadafb33" />
