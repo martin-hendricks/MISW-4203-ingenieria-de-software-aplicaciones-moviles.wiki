@@ -1,3 +1,5 @@
+# Pruebas Exploratorias TestLab Firebase
+
 Se construye apk y se ejecuta test lab firebase para realizar las pruebas exploratorias.
 
 
@@ -10,4 +12,10 @@ Se construye apk y se ejecuta test lab firebase para realizar las pruebas explor
 <img width="1509" height="1049" alt="image" src="https://github.com/user-attachments/assets/16c9cbde-7e22-4e64-a5ce-295b22edd17c" />
 
 [Recursos generados por Firebase TestLab](https://uniandes-my.sharepoint.com/:f:/g/personal/am_rodriguezs1_uniandes_edu_co1/IgA9pgmXTe6fRJCD6cqbeSUeAba-oamyNqGzQqkcs4h1dMQ?e=h3dhM6)
+
+# Pruebas Exploratorias ADB monkey
+
+<img width="1801" height="1130" alt="image" src="https://github.com/user-attachments/assets/464f17bd-da52-4ce9-b0d1-8ae470252341" />
+
+<img width="1824" height="1135" alt="image" src="https://github.com/user-attachments/assets/5e9e98f4-31cf-4e8e-bcba-bf996f378005" />
 
