@@ -2,6 +2,10 @@
 
 <img width="719" height="289" alt="image" src="https://github.com/user-attachments/assets/b9b17e0f-329b-4fea-866a-a258c70e7ab4" />
 
+### Detalle álbum
+
+<img width="720" height="372" alt="image" src="https://github.com/user-attachments/assets/a9cef0d2-0d92-48e3-97ae-3a0dc7a2f172" />
+
 ### Cargando artistas
 
 <img width="720" height="325" alt="image" src="https://github.com/user-attachments/assets/903065d4-7e94-4eba-a60a-fee443bf4f79" />
