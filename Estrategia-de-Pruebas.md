@@ -217,6 +217,31 @@ Durante la revisión de los resultados se identificaron dos incidencias relacion
 | E2E-HU006-04   | Navegación desde Lista de Coleccionistas      | Verifica que al seleccionar un coleccionista de la lista se navega correctamente a su pantalla de detalle. Validaciones: tap abre detalle, ID correcto pasado, transición suave, botón volver regresa a lista.                                                                                                                             | [📦 Evidencia](https://uniandes-my.sharepoint.com/:b:/g/personal/am_rodriguezs1_uniandes_edu_co1/IQB4DzcrE0o5RaMmm8nR8iW9AYXh9KEtUjNOTdch0JykvQs?e=hqJdC2) |
 | E2E-HU006-05   | Validación de Información Completa del Coleccionista | Verifica que todos los datos del coleccionista se muestran correctamente en la pantalla de detalle. Validaciones: nombre visible, email visible, teléfono visible, lista álbumes favoritos con nombres, lista artistas favoritos con nombres, formato correcto de campos.                                                                  | [📦 Evidencia](https://uniandes-my.sharepoint.com/:b:/g/personal/am_rodriguezs1_uniandes_edu_co1/IQB4DzcrE0o5RaMmm8nR8iW9AYXh9KEtUjNOTdch0JykvQs?e=hqJdC2) |
 
+### Resultados Crear álbum
+| Escenario | Funcionalidad | Descripción | Enlace a evidencias |
+|-----------|---------------|-------------|---------------------|
+| E2E-HU007-01 | Creación Exitosa de un Álbum | Verifica que se puede crear un álbum exitosamente completando el formulario con todos los datos requeridos. Validaciones: lista inicial de álbumes, botón agregar visible, formulario completo (nombre, portada, fecha, descripción, género, sello), selectores funcionando correctamente, creación exitosa. | |
+| E2E-HU007-02 | Manejo de Errores al Crear un Álbum | Verifica que se manejan correctamente los errores al intentar crear un álbum cuando el servicio responde con error. Validaciones: navegación correcta, formulario acepta datos, botón habilitado, mensaje de error visible, usuario puede reintentar. | |
+
+
+### Resultados Asociar álbum a un artista
+
+| Escenario | Funcionalidad | Descripción | Enlace a evidencias |
+|-----------|---------------|-------------|---------------------|
+| E2E-HU015-01 | Asociación Exitosa de Álbum a Artista | Verifica que se puede asociar un álbum existente a un artista de manera exitosa. Validaciones: carga de lista de álbumes, selección de álbum, botón agregar visible, asociación exitosa sin errores, capturas en momentos clave. | |
+| E2E-HU015-02 | Carga de Lista de Álbumes | Verifica que la lista de álbumes se carga y muestra correctamente con toda su información. Validaciones: álbumes mostrados con nombres completos, performers visibles, coincidencia con API. | |
+| E2E-HU015-03 | Selección de Álbum | Verifica que se puede seleccionar un álbum y se muestra correctamente el indicador visual de selección. Validaciones: botón oculto inicialmente, ícono de selección visible, cambio de selección funcional. | |
+| E2E-HU015-04 | Búsqueda por Nombre de Álbum | Verifica que la funcionalidad de búsqueda filtra correctamente los álbumes por nombre. Validaciones: campo de búsqueda funcional, filtrado correcto, resultados coherentes. | |
+| E2E-HU015-05 | Búsqueda por Nombre de Performer | Verifica que la búsqueda también funciona filtrando por nombre del artista/performer. Validaciones: filtrado por performer funcional, resultados correctos. | |
+| E2E-HU015-06 | Resultados Vacíos de Búsqueda | Verifica el comportamiento cuando una búsqueda no encuentra resultados. Validaciones: sin resultados mostrados, interfaz maneja estado vacío correctamente. | |
+| E2E-HU015-07 | Error en Asociación de Álbum | Verifica que se maneja correctamente un error al intentar asociar un álbum a un artista. Validaciones: mensaje de error visible, sin navegación automática, usuario puede reintentar. | |
+| E2E-HU015-08 | Error al Cargar Lista de Álbumes | Verifica que se maneja correctamente un error al cargar la lista inicial de álbumes. Validaciones: mensaje de error mostrado, botón reintentar visible, interfaz consistente. | |
+| E2E-HU015-09 | Navegación Hacia Atrás | Verifica que el botón de volver funciona correctamente para regresar a la pantalla anterior. Validaciones: botón volver visible, callback de navegación ejecutado correctamente. | |
+| E2E-HU015-10 | Lista Vacía de Álbumes | Verifica el comportamiento cuando no hay álbumes disponibles para asociar. Validaciones: mensaje de lista vacía mostrado, interfaz maneja estado vacío. | |
+| E2E-HU015-11 | Visualización de Álbum Sin Performers | Verifica que los álbumes sin artista asignado muestran "Artista desconocido". Validaciones: texto "Artista desconocido" visible, manejo correcto de datos faltantes. | |
+| E2E-HU015-12 | Elementos de la Barra Superior | Verifica que todos los elementos de la interfaz superior están presentes y correctamente etiquetados. Validaciones: título visible, botón volver accesible, campo de búsqueda funcional, ícono de búsqueda presente, etiquetado para accesibilidad. | |
+
+
 ### Resultados  Perfilamiento de la APP
 Se realizo análisis de desempeño con el perfilamiento de la app, se tuvieron en cuenta ítems de **cpu** , **memoria** y el llamado de solicitudes http fuera del hilo principal de la aplicación, se hizo uso de cache mediante el uso de SQLite. 
 * [Perfilamiento](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Perfilamiento-de-la-App)
