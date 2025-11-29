@@ -6,6 +6,6 @@
 
 ## Mejoras 
 
-Luego de revisar reporte de accesibilidad se aplican sugerencias de mejora y quedamos con solo esto en el reporte lo cuál es un Falso positivo.
+Luego de revisar reporte de accesibilidad se aplican las sugerencias de mejora y se evidencio una mejora con respecto al primer análisis, sin embargo se ven de nuevo advertencias con relación a textos duplicados que concluimos son falsos positivo.
 
 <img width="1481" height="1119" alt="image" src="https://github.com/user-attachments/assets/45601a3d-6bd9-4ad4-b00c-6f16e9172596" />
