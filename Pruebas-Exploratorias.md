@@ -11,8 +11,3 @@ Se construye apk y se ejecuta test lab firebase para realizar las pruebas explor
 
 [Recursos generados por Firebase TestLab](https://uniandes-my.sharepoint.com/:f:/g/personal/am_rodriguezs1_uniandes_edu_co1/IgA9pgmXTe6fRJCD6cqbeSUeAba-oamyNqGzQqkcs4h1dMQ?e=h3dhM6)
 
-## Mejoras 
-
-Luego de revisar reporte de accesibilidad se aplican sugerencias de mejora y quedamos con solo esto en el reporte lo cuál es un Falso positivo.
-
-<img width="1481" height="1119" alt="image" src="https://github.com/user-attachments/assets/45601a3d-6bd9-4ad4-b00c-6f16e9172596" />
