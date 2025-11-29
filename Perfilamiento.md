@@ -1,0 +1,25 @@
+### Pico inicial
+
+<img width="719" height="289" alt="image" src="https://github.com/user-attachments/assets/b9b17e0f-329b-4fea-866a-a258c70e7ab4" />
+
+### Cargando artistas
+
+<img width="720" height="325" alt="image" src="https://github.com/user-attachments/assets/903065d4-7e94-4eba-a60a-fee443bf4f79" />
+
+### Detalle de artistas
+
+<img width="720" height="336" alt="image" src="https://github.com/user-attachments/assets/f06dc854-bedb-4de4-92c7-f5ee5596f625" />
+
+### Listado coleccionistas
+
+<img width="720" height="362" alt="image" src="https://github.com/user-attachments/assets/35c5c445-045b-4e5d-b8c1-0d8a9e46bdbb" />
+
+### Detalle coleccionistas
+
+<img width="720" height="356" alt="image" src="https://github.com/user-attachments/assets/cadb11c7-98e8-49e5-8226-37d564ccfc28" />
+
+### Crear álbum
+
+### Get mostrar listado albumes para asociarlo a artista
+
+<img width="720" height="336" alt="image" src="https://github.com/user-attachments/assets/cb63aacb-2511-4326-ae2e-ca2615786359" />
