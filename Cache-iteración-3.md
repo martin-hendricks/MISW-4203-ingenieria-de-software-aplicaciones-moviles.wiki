@@ -303,19 +303,19 @@ suspend fun refreshMusician(id: Int): Result<Musician> {
 
 #### Ventajas de esta Estrategia:
 
-1. **✅ Optimización de Tráfico:**
+1. **Optimización de Tráfico:**
    - Solo refresca el músico afectado
    - No recarga toda la lista de músicos
 
-2. **✅ Optimización de Base de Datos:**
+2. **Optimización de Base de Datos:**
    - Solo actualiza un registro (el músico)
    - No borra ni reinserta toda la tabla
 
-3. **✅ Precisión:**
+3. **Precisión:**
    - El refresh asegura que los datos del músico estén actualizados
    - Captura cualquier cambio adicional que el backend haya hecho
 
-4. **✅ Menor Latencia:**
+4. **Menor Latencia:**
    - GET de un solo músico es más rápido que GET de todos
 
 ---
