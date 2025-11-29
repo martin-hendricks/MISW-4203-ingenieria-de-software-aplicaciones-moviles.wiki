@@ -1,9 +1,9 @@
 Se construye apk y se ejecuta test lab firebase para realizar las pruebas exploratorias.
 
 
-<img width="1738" height="506" alt="image" src="https://github.com/user-attachments/assets/98c1a625-3d4b-414a-8a7e-f389eadafb33" />
+<img width="1638" height="406" alt="image" src="https://github.com/user-attachments/assets/98c1a625-3d4b-414a-8a7e-f389eadafb33" />
 
-<img width="1759" height="1103" alt="image" src="https://github.com/user-attachments/assets/593b600d-0f02-46fd-ae37-40b98f75d8cb" />
+<img width="1659" height="903" alt="image" src="https://github.com/user-attachments/assets/593b600d-0f02-46fd-ae37-40b98f75d8cb" />
 
 [Gráfico de rastreo](https://uniandes-my.sharepoint.com/:i:/g/personal/am_rodriguezs1_uniandes_edu_co1/IQDj2oHxGLXVRrz5ni1LjIrAAbFFXZS6NTLiPRRIAAJGrgs?e=2yWsa5)
 
