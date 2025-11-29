@@ -67,7 +67,7 @@ Este archivo centraliza todos los entregables y artefactos del proyecto, organiz
 
 * 8 historias de usuario implementadas
     * [Diseño arquitectónico](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Dise%C3%B1o-Arquitect%C3%B3nico-FINAL--iteraci%C3%B3n-3)
-    * [Reflexión de la estimación de la iteración 2](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Reflexi%C3%B3n-iteraci%C3%B3n-2)
+    * [Reflexión de la estimación de la iteración 2](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Reflexi%C3%B3n-de-la-estimaci%C3%B3n-iteraci%C3%B3n-2)
     * [Gráfica de velocidad de la iteración 2](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/gr%C3%A1fica-de-la-iteraci%C3%B3n-2)
     * [Micro-optimizaciones realizadas Iteración 3]()
     * [Perfilamiento de la app Iteración 3]()
