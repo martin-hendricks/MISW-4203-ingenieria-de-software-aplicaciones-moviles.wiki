@@ -75,7 +75,7 @@ Este archivo centraliza todos los entregables y artefactos del proyecto, organiz
     * [Implementación Cache Iteración 3](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Cache-iteraci%C3%B3n-3)
     * [Estrategia de pruebas](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Estrategia-de-Pruebas)
     * [Pruebas de reconocimiento aleatorias y de exploración sistemática](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Pruebas-de-reconocimiento-aleatorias-y-de-exploraci%C3%B3n-sistem%C3%A1tica)
-    * [Reporte de accesibilidad Iteración 3]()
+    * [Reporte de accesibilidad Iteración 3](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Reporte-de-accesibilidad)
     * [Casos de prueba en Espresso Iteración 3](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Escenarios-de-Prueba-E2E)
     * [Reportes de defectos]()
     * [Resultado de las pruebas](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Estrategia-de-Pruebas#7-resultados-estrategia-de-pruebas---iteraci%C3%B3n-iii)
