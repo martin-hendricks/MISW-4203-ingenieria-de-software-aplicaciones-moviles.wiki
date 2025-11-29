@@ -217,6 +217,7 @@ Durante la revisión de los resultados se identificaron dos incidencias relacion
 | E2E-HU006-04   | Navegación desde Lista de Coleccionistas      | Verifica que al seleccionar un coleccionista de la lista se navega correctamente a su pantalla de detalle. Validaciones: tap abre detalle, ID correcto pasado, transición suave, botón volver regresa a lista.                                                                                                                             | [📦 Evidencia](https://uniandes-my.sharepoint.com/:b:/g/personal/am_rodriguezs1_uniandes_edu_co1/IQB4DzcrE0o5RaMmm8nR8iW9AYXh9KEtUjNOTdch0JykvQs?e=hqJdC2) |
 | E2E-HU006-05   | Validación de Información Completa del Coleccionista | Verifica que todos los datos del coleccionista se muestran correctamente en la pantalla de detalle. Validaciones: nombre visible, email visible, teléfono visible, lista álbumes favoritos con nombres, lista artistas favoritos con nombres, formato correcto de campos.                                                                  | [📦 Evidencia](https://uniandes-my.sharepoint.com/:b:/g/personal/am_rodriguezs1_uniandes_edu_co1/IQB4DzcrE0o5RaMmm8nR8iW9AYXh9KEtUjNOTdch0JykvQs?e=hqJdC2) |
 
+## 7. Resultados estrategia de pruebas - Iteración III
 ### Resultados Crear álbum
 | Escenario | Funcionalidad | Descripción | Enlace a evidencias |
 |-----------|---------------|-------------|---------------------|
