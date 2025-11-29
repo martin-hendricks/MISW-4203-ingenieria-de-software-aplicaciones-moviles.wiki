@@ -30,6 +30,24 @@ Implementación Sin Impacto
 
 ### Patrón MVVM con Clean Architecture
 
+### Componentes Clave
+
+#### Capa de Datos
+- **Repositorios**: `MusicianRepository`, `CollectorRepository`
+- **APIs**: `MusicianApiService`, `CollectorApiService` 
+- **Cache**: Room Database con estrategia cache-first
+- **Gestión de Estado**: Result wrapper para manejo de errores
+
+#### Capa de Presentación
+- **Pantallas**: `ArtistListScreen`, `ArtistDetailScreen`, `CollectorListScreen`, `CollectorDetailScreen`
+- **Componentes**: `VinilosListItem`, `VinilosListView` (reutilizables)
+- **Navegación**: Sistema basado en Navigation Compose
+
+#### Capa de Lógica
+- **ViewModels**: Manejo reactivo con StateFlow
+- **Estados UI**: Sealed interfaces (`Loading`, `Success`, `Error`, `Empty`)
+- **Corrutinas**: Manejo asíncrono con dispatchers optimizados
+
 
 ## Conclusión
 La iteración fue excepcionalmente exitosa, entregando no solo las funcionalidades planeadas sino estableciendo fundamentos sólidos para el futuro del producto.
