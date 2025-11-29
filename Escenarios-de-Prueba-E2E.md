@@ -15,9 +15,9 @@
 
 ## Iteración 3
 
-[HU007 - Crear álbum]()
+[HU007 - Crear álbum](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Escenarios-de-Prueba-E2E#hu007---crear-%C3%A1lbum)
 
-[HU015 - Agregar álbum a un artista]()
+[HU015 - Agregar álbum a un artista](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Escenarios-de-Prueba-E2E#hu015---asociar-%C3%A1lbum-a-un-artista)
 
 
 # HU001 - Consultar Catálogo de Álbumes
