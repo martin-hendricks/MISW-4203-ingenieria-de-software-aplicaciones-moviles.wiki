@@ -25,3 +25,7 @@
 ### Get mostrar listado albumes para asociarlo a artista
 
 <img width="720" height="336" alt="image" src="https://github.com/user-attachments/assets/cb63aacb-2511-4326-ae2e-ca2615786359" />
+
+### Guardar asociación álbum artista
+
+<img width="720" height="367" alt="image" src="https://github.com/user-attachments/assets/5e483e98-b4ca-4f1e-9c9a-2536b06aa632" />
