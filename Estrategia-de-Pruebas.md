@@ -221,8 +221,8 @@ Durante la revisión de los resultados se identificaron dos incidencias relacion
 ### Resultados Crear álbum
 | Escenario | Funcionalidad | Descripción | Enlace a evidencias |
 |-----------|---------------|-------------|---------------------|
-| E2E-HU007-01 | Creación Exitosa de un Álbum | Verifica que se puede crear un álbum exitosamente completando el formulario con todos los datos requeridos. Validaciones: lista inicial de álbumes, botón agregar visible, formulario completo (nombre, portada, fecha, descripción, género, sello), selectores funcionando correctamente, creación exitosa. | [📦 Evidencia]() |
-| E2E-HU007-02 | Manejo de Errores al Crear un Álbum | Verifica que se manejan correctamente los errores al intentar crear un álbum cuando el servicio responde con error. Validaciones: navegación correcta, formulario acepta datos, botón habilitado, mensaje de error visible, usuario puede reintentar. |[📦 Evidencia]() |
+| E2E-HU007-01 | Creación Exitosa de un Álbum | Verifica que se puede crear un álbum exitosamente completando el formulario con todos los datos requeridos. Validaciones: lista inicial de álbumes, botón agregar visible, formulario completo (nombre, portada, fecha, descripción, género, sello), selectores funcionando correctamente, creación exitosa. | [📦 Evidencia](https://uniandes-my.sharepoint.com/:b:/g/personal/am_rodriguezs1_uniandes_edu_co1/IQCFVOAPjJewSJJI4tK7en9DAc31J3wy3Y07moxgL3IRZhw?e=cjUc4Z) |
+| E2E-HU007-02 | Manejo de Errores al Crear un Álbum | Verifica que se manejan correctamente los errores al intentar crear un álbum cuando el servicio responde con error. Validaciones: navegación correcta, formulario acepta datos, botón habilitado, mensaje de error visible, usuario puede reintentar. |[📦 Evidencia](https://uniandes-my.sharepoint.com/:i:/g/personal/am_rodriguezs1_uniandes_edu_co1/IQDOI6Oz50CcSpdk_JVyePBVAXPbCJzQoAwAJAwWhkVHj5M?e=8Xw8Bc) |
 
 
 ### Resultados Asociar álbum a un artista
