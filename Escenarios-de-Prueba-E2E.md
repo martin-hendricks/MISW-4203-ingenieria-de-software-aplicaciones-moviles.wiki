@@ -727,26 +727,267 @@ Para conocer sus gustos musicales.
 
 **Archivo:** `CollectorDetailE2ETest.kt:246-272`
 
-# HU007 - Crear álbum
 
+# HU007 - Crear álbum
 ## Escenarios de Pruebas E2E
 
 ### Historia de Usuario
 
 **Como** coleccionista
-
 **Quiero** agregar un álbum al listado
-
 **Para** escoger los que más me interesan
+---
+
+## Escenarios de Prueba
+
+### E2E-HU007-01: Creación Exitosa de un Álbum
+**Descripción:** Verifica que se puede crear un álbum exitosamente completando el formulario con todos los datos requeridos y que se muestra el mensaje de confirmación.
+
+**Validaciones:**
+- Se muestra correctamente la lista de álbumes inicial
+- El botón "Agregar" está visible y es clickeable
+- Se carga correctamente el formulario de creación de álbum
+- Todos los campos del formulario son editables:
+  - Nombre del Álbum
+  - URL de la Portada
+  - Fecha de lanzamiento (mediante selector de calendario)
+  - Descripción
+  - Género (mediante dropdown)
+  - Sello Discográfico (mediante dropdown)
+- El selector de fecha (DatePicker) funciona correctamente
+- Los dropdowns de Género y Sello Discográfico se despliegan y permiten selección
+- El botón "Crear Álbum" se habilita cuando el formulario es válido
+- Se crea exitosamente el álbum al hacer clic en "Crear Álbum"
+- Se captura screenshot del estado final exitoso
+
+**Método de prueba:** `testSuccessfulAlbumCreation()`
+
+**Ubicación:** CreateAlbumE2ETest.kt
+---
+
+### E2E-HU007-02: Manejo de Errores al Crear un Álbum
+**Descripción:** Verifica que se manejan correctamente los errores al intentar crear un álbum cuando el servicio responde con error.
+
+**Validaciones:**
+- Se muestra correctamente la lista de álbumes inicial
+- Se navega correctamente a la pantalla de crear álbum
+- El formulario acepta todos los datos de entrada correctamente
+- El botón "Crear Álbum" está habilitado con datos válidos
+- Al ocurrir un error del servidor, se muestra el mensaje "Error"
+- Se captura screenshot del estado de error
+- El usuario permanece en la pantalla de creación para poder reintentar
+
+**Método de prueba:** `testCreateAlbumErrorHandling()`
+
+**Ubicación:** CreateAlbumE2ETest.kt
 
 # HU015 - Asociar álbum a un artista
 
 ## Escenarios de Pruebas E2E
-
 ### Historia de Usuario
 
 **Como** coleccionista
-
 **Quiero** agregar un álbum a un artista
-
 **Para** actualizar su información
+
+## Escenarios de Prueba
+## HU015 - Agregar Álbum a un Artista
+
+### E2E-HU015-01: Asociación Exitosa de Álbum a Artista
+**Descripción:** Verifica que se puede asociar un álbum existente a un artista de manera exitosa.
+
+**Validaciones:**
+- Se carga correctamente la lista de álbumes disponibles
+- El álbum "Abbey Road" está visible en la lista
+- Se puede seleccionar un álbum haciendo clic sobre él
+- El botón "Agregar Álbum Seleccionado" aparece al seleccionar un álbum
+- Al hacer clic en "Agregar Álbum Seleccionado", se realiza la asociación
+- No se muestran mensajes de error después de la asociación exitosa
+- Se capturan screenshots en 3 momentos clave:
+  1. Lista de álbumes cargada
+  2. Álbum seleccionado
+  3. Asociación exitosa
+
+**Método de prueba:** `testSuccessfulAlbumAssociation()`
+
+**Ubicación:** AssociateAlbumToArtistE2ETest.kt:112
+
+---
+
+### E2E-HU015-02: Carga de Lista de Álbumes
+**Descripción:** Verifica que la lista de álbumes se carga y muestra correctamente con toda su información.
+
+**Validaciones:**
+- Se muestran todos los álbumes de prueba:
+  - "Abbey Road"
+  - "The Dark Side of the Moon"
+  - "Led Zeppelin IV"
+- Se muestran los nombres de los performers correctamente:
+  - "The Beatles"
+  - "Pink Floyd"
+- Todos los datos coinciden con la respuesta del API
+- Se captura screenshot de la lista completa
+
+**Método de prueba:** `testAlbumListLoading()`
+
+**Ubicación:** AssociateAlbumToArtistE2ETest.kt:202
+
+---
+
+### E2E-HU015-03: Selección de Álbum
+**Descripción:** Verifica que se puede seleccionar un álbum y se muestra correctamente el indicador visual de selección.
+
+**Validaciones:**
+- Inicialmente el botón "Agregar Álbum Seleccionado" no está visible
+- Al seleccionar un álbum, aparece el ícono "Seleccionado"
+- El botón "Agregar Álbum Seleccionado" se muestra al seleccionar
+- Se puede cambiar la selección a otro álbum
+- El botón permanece visible al cambiar de selección
+- Se capturan screenshots en 3 estados:
+  1. Sin selección
+  2. Primer álbum seleccionado
+  3. Otro álbum seleccionado
+
+**Método de prueba:** `testAlbumSelection()`
+
+**Ubicación:** AssociateAlbumToArtistE2ETest.kt:248
+
+---
+
+### E2E-HU015-04: Búsqueda por Nombre de Álbum
+**Descripción:** Verifica que la funcionalidad de búsqueda filtra correctamente los álbumes por nombre.
+
+**Validaciones:**
+- Inicialmente se muestran todos los álbumes
+- El campo de búsqueda "Buscar álbum..." está visible y funcional
+- Al ingresar "Abbey" en el campo de búsqueda:
+  - Se filtra y muestra solo "Abbey Road"
+  - Los demás álbumes no se muestran
+- Se capturan screenshots antes y después de la búsqueda
+
+**Método de prueba:** `testSearchFunctionalityByAlbumName()`
+
+**Ubicación:** AssociateAlbumToArtistE2ETest.kt:315
+
+---
+
+### E2E-HU015-05: Búsqueda por Nombre de Performer
+**Descripción:** Verifica que la búsqueda también funciona filtrando por nombre del artista/performer.
+
+**Validaciones:**
+- La búsqueda por "Pink Floyd" muestra los álbumes correctos
+- Se muestra "The Dark Side of the Moon"
+- Se filtran correctamente los álbumes que no coinciden
+- Se capturan screenshots del antes y después de la búsqueda
+
+**Método de prueba:** `testSearchFunctionalityByPerformer()`
+
+**Ubicación:** AssociateAlbumToArtistE2ETest.kt:365
+---
+
+### E2E-HU015-06: Resultados Vacíos de Búsqueda
+**Descripción:** Verifica el comportamiento cuando una búsqueda no encuentra resultados.
+
+**Validaciones:**
+- Al buscar "XYZ123NoExiste" no se muestran álbumes
+- No se muestra "Abbey Road"
+- No se muestra "The Dark Side of the Moon"
+- La interfaz maneja correctamente el estado vacío
+- Se captura screenshot del estado sin resultados
+
+**Método de prueba:** `testEmptySearchResults()`
+
+**Ubicación:** AssociateAlbumToArtistE2ETest.kt:411
+
+---
+
+### E2E-HU015-07: Error en Asociación de Álbum
+**Descripción:** Verifica que se maneja correctamente un error al intentar asociar un álbum a un artista.
+
+**Validaciones:**
+- Se puede seleccionar un álbum correctamente
+- Al intentar asociar y recibir error del servidor:
+  - Se muestra el mensaje "Error"
+  - No se navega automáticamente hacia atrás
+  - El usuario puede ver el error y reintentar
+- Se capturan screenshots antes y después del error
+
+**Método de prueba:** `testAssociationError()`
+
+**Ubicación:** AssociateAlbumToArtistE2ETest.kt:459
+
+---
+
+### E2E-HU015-08: Error al Cargar Lista de Álbumes
+**Descripción:** Verifica que se maneja correctamente un error al cargar la lista inicial de álbumes.
+
+**Validaciones:**
+- Al fallar la carga de álbumes se muestra "Error al cargar álbumes"
+- El botón "Reintentar" está visible y disponible
+- La interfaz no queda en un estado inconsistente
+- Se captura screenshot del estado de error
+
+**Método de prueba:** `testAlbumListError()`
+
+**Ubicación:** AssociateAlbumToArtistE2ETest.kt:528
+
+---
+
+### E2E-HU015-09: Navegación Hacia Atrás
+**Descripción:** Verifica que el botón de volver funciona correctamente para regresar a la pantalla anterior.
+
+**Validaciones:**
+- El botón "Volver" está visible en la barra superior
+- Al hacer clic en "Volver" se llama correctamente al callback de navegación
+- Se capturan screenshots antes y después de la navegación
+
+**Método de prueba:** `testBackNavigation()`
+
+**Ubicación:** AssociateAlbumToArtistE2ETest.kt:570
+---
+
+### E2E-HU015-10: Lista Vacía de Álbumes
+**Descripción:** Verifica el comportamiento cuando no hay álbumes disponibles para asociar.
+
+**Validaciones:**
+- Se muestra el mensaje "No hay álbumes disponibles"
+- La interfaz maneja correctamente el estado vacío
+- No se muestran elementos de lista
+- Se captura screenshot del estado vacío
+
+**Método de prueba:** `testEmptyAlbumList()`
+
+**Ubicación:** AssociateAlbumToArtistE2ETest.kt:616
+
+---
+
+### E2E-HU015-11: Visualización de Álbum Sin Performers
+**Descripción:** Verifica que los álbumes sin artista asignado muestran "Artista desconocido".
+
+**Validaciones:**
+- Se muestra el álbum "Unknown Artist Album"
+- Se muestra el texto "Artista desconocido" para álbumes sin performer
+- La interfaz maneja correctamente álbumes sin datos de performer
+- Se captura screenshot del álbum sin performer
+
+**Método de prueba:** `testAlbumWithoutPerformersDisplay()`
+
+**Ubicación:** AssociateAlbumToArtistE2ETest.kt:654
+
+---
+
+### E2E-HU015-12: Elementos de la Barra Superior
+**Descripción:** Verifica que todos los elementos de la interfaz superior están presentes y correctamente etiquetados.
+
+**Validaciones:**
+- El título "Agregar Álbum" está visible
+- El botón "Volver" está presente y accesible
+- El campo de búsqueda "Buscar álbum..." está visible
+- El ícono de búsqueda está presente
+- Todos los elementos de UI están correctamente etiquetados para accesibilidad
+- Se captura screenshot de los elementos de interfaz
+
+**Método de prueba:** `testTopBarElements()`
+
+**Ubicación:** AssociateAlbumToArtistE2ETest.kt:695
+
