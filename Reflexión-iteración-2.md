@@ -1,4 +1,4 @@
-# Reflexión de Iteración 2 - Historias de Usuario HU003, HU004, HU005, HU006
+# Reflexión de Iteración 2 
 
 Durante la iteración anterior se implementaron exitosamente 4 historias de usuario en la aplicación Vinilos, incluyendo una historia emergente (HU006) que surgió naturalmente durante el desarrollo. La implementación siguió una arquitectura MVVM robusta con énfasis en calidad, testing y accesibilidad.
 
