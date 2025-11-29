@@ -247,6 +247,9 @@ Durante la revisión de los resultados se identificaron dos incidencias relacion
 Se realizo análisis de desempeño con el perfilamiento de la app, se tuvieron en cuenta ítems de **cpu** , **memoria** y el llamado de solicitudes http fuera del hilo principal de la aplicación, se hizo uso de cache mediante el uso de SQLite. 
 * [Perfilamiento](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Perfilamiento-de-la-App)
 
+## Pruebas Exploratorias
+
+[Documento de pruebas exploratorias.](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Pruebas-Exploratorias)
 
 ## Incidencias detectadas
 
