@@ -73,7 +73,7 @@ Este archivo centraliza todos los entregables y artefactos del proyecto, organiz
     * [Perfilamiento de la app Iteración 3]()
     * [Corrutinas Iteración 3]()
     * [Implementación Cache Iteración 3]()
-    * [Estrategia de pruebas]()
+    * [Estrategia de pruebas](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Iteraci%C3%B3n-2)
     * [Pruebas de reconocimiento aleatorias y de exploración sistemática]()
     * [Reporte de accesibilidad Iteración 3]()
     * [Casos de prueba en Espresso Iteración 3](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Escenarios-de-Prueba-E2E)
