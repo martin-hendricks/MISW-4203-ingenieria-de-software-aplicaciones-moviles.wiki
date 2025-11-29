@@ -77,6 +77,6 @@ Este archivo centraliza todos los entregables y artefactos del proyecto, organiz
     * [Pruebas de reconocimiento aleatorias y de exploración sistemática](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Pruebas-de-reconocimiento-aleatorias-y-de-exploraci%C3%B3n-sistem%C3%A1tica)
     * [Reporte de accesibilidad Iteración 3](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Reporte-de-accesibilidad)
     * [Casos de prueba en Espresso Iteración 3](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Escenarios-de-Prueba-E2E)
-    * [Reportes de defectos]()
+    * [Reportes de defectos](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/issues/102)
     * [Resultado de las pruebas](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Estrategia-de-Pruebas#7-resultados-estrategia-de-pruebas---iteraci%C3%B3n-iii)
     * [Código de la app con las historias de usuario seleccionadas]()
