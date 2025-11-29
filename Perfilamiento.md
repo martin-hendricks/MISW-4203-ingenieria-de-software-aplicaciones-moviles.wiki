@@ -1,4 +1,4 @@
-### Pico inicial
+### Carga inicial, listado álbumes
 
 <img width="719" height="289" alt="image" src="https://github.com/user-attachments/assets/b9b17e0f-329b-4fea-866a-a258c70e7ab4" />
 
@@ -19,6 +19,8 @@
 <img width="720" height="356" alt="image" src="https://github.com/user-attachments/assets/cadb11c7-98e8-49e5-8226-37d564ccfc28" />
 
 ### Crear álbum
+
+<img width="719" height="340" alt="image" src="https://github.com/user-attachments/assets/8555ceaf-88d7-41f5-bfe4-937b15cd2206" />
 
 ### Get mostrar listado albumes para asociarlo a artista
 
