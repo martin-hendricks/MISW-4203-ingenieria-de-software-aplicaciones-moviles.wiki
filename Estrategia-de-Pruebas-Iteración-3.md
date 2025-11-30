@@ -259,7 +259,7 @@ Durante la revisión de los resultados se identificaron dos incidencias relacion
 
 Se realizo análisis de desempeño con el perfilamiento de la app, se tuvieron en cuenta ítems de **cpu**, **memoria** y el llamado de solicitudes http fuera del hilo principal de la aplicación, se hizo uso de cache mediante el uso de SQLite.
 
-- [Perfilamiento](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Perfilamiento-de-la-App)
+- [Perfilamiento](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Perfilamiento)
 
 ## Pruebas Exploratorias
 
@@ -274,6 +274,10 @@ Se realizo análisis de desempeño con el perfilamiento de la app, se tuvieron e
 Durante la ejecución de las pruebas y la revisión de los resultados no se identificaron incidencias para esta iteración, por otro lado, se corrigieron las incidencias reportadas en la iteración anterior. Link a los [Issues](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/issues)
 
 ## Retrospectiva iteración 2
+
+<img width="1063" height="757" alt="image" src="https://github.com/user-attachments/assets/3108ab41-28d4-4fc7-b813-d5edc886120a" />
+
+<img width="1038" height="588" alt="image" src="https://github.com/user-attachments/assets/dfe4f6e8-3812-4f2d-8808-450cdcc520cf" />
 
 En la iteración numero 2 tuvimos mejoras considerables con relación a la iteración anterior, en esta fase del proyecto se logro incluir una HU adicional a la planificada dentro del sprint gracias a el esfuerzo y dedicación del equipo. En cuanto a los aspectos de mejora acordamos el refinamiento de los diagramas de arquitectura para que el diseño quede mas detallado y acorde a lo solicitado en el proyecto, también ahondar en el uso de las herramientas de profiling que nos permitirán tener una aplicación con mejor desempeño.
 
