@@ -251,6 +251,10 @@ Se realizo análisis de desempeño con el perfilamiento de la app, se tuvieron e
 
 [Documento de pruebas exploratorias.](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Pruebas-Exploratorias)
 
+## Reporte Pruebas Accesibilidad
+
+[Documento Pruebas Accesibilidad](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Reporte-de-accesibilidad)
+
 ## Incidencias detectadas
 
 Durante la ejecución de las pruebas y la revisión de los resultados no se identificaron incidencias para esta iteración, por otro lado, se corrigieron las incidencias reportadas en la iteración anterior. 
