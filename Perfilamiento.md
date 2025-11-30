@@ -33,3 +33,14 @@
 ### Guardar asociación álbum artista
 
 <img width="720" height="367" alt="image" src="https://github.com/user-attachments/assets/5e483e98-b4ca-4f1e-9c9a-2536b06aa632" />
+
+## Coroutines
+
+### Lista de álbumes para seleccionar pantalla principal
+
+<img width="720" height="379" alt="image" src="https://github.com/user-attachments/assets/397cf7b5-1d5f-4607-9ae7-fedff32797fd" />
+
+### Crear en dao corrutine guardando en cache
+
+<img width="720" height="382" alt="image" src="https://github.com/user-attachments/assets/966ac3d1-456d-4667-84b0-c7a976e90783" />
+
