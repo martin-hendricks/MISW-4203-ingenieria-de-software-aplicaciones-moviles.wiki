@@ -249,7 +249,7 @@ Se realizo análisis de desempeño con el perfilamiento de la app, se tuvieron e
 
 ## Pruebas Exploratorias
 
-[Documento de pruebas exploratorias.](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Pruebas-Exploratorias)
+[Documento de pruebas exploratorias.](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Pruebas-de-reconocimiento-aleatorias-y-de-exploraci%C3%B3n-sistem%C3%A1tica)
 
 ## Reporte Pruebas Accesibilidad
 
