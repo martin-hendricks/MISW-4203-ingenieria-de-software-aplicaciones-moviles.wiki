@@ -40,7 +40,12 @@
 
 <img width="720" height="379" alt="image" src="https://github.com/user-attachments/assets/397cf7b5-1d5f-4607-9ae7-fedff32797fd" />
 
-### Crear en dao corrutine guardando en cache
+### Crear Álbum
+
+Crear en dao corrutine guardando en la base de datos  la operación de inserción en la base de datos Room, que es una operación bloqueante que debe ejecutarse en un thread de IO.
 
 <img width="720" height="382" alt="image" src="https://github.com/user-attachments/assets/966ac3d1-456d-4667-84b0-c7a976e90783" />
 
+### Asociar álbum al artista
+
+<img width="720" height="366" alt="image" src="https://github.com/user-attachments/assets/0358f012-b3d8-47fc-bf26-84700ac5ceba" />
