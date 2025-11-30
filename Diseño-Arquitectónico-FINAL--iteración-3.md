@@ -10,4 +10,4 @@
 
 
 ### Diagrama de componentes
-![Componentes](https://github.com/user-attachments/assets/63639737-5bd7-4e33-b300-24bc237d809e)
+![ComponentesFinal](https://github.com/user-attachments/assets/cb4b0f71-f13f-4fc7-ab71-0ef2581d78e0)
