@@ -1,6 +1,6 @@
 # Estrategia de Pruebas - Aplicación Vinilos (Android)
 
-[Diseño arquitectónico Final - Iteración 3](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Dise%C3%B1o-Arquitect%C3%B3nico-iteraci%C3%B3n-2-W5)
+[Diseño arquitectónico Final - Iteración 3](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Dise%C3%B1o-Arquitect%C3%B3nico-FINAL--iteraci%C3%B3n-3)
 
 ## 1. Aplicación Bajo Pruebas (ABP)
 
@@ -46,7 +46,7 @@ Las pruebas de UI verificarán adherencia al diseño y principios de **Material 
 
 ### 1.9 Diseño arquitectónico
 
-[Link al diseño arquitectónico](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Dise%C3%B1o-arquitectonico)
+[Link al diseño arquitectónico](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Dise%C3%B1o-Arquitect%C3%B3nico-FINAL--iteraci%C3%B3n-3)
 
 ---
 
