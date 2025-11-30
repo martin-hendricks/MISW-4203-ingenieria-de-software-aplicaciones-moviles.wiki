@@ -19,7 +19,7 @@ El análisis se centró en las principales funcionalidades de la aplicación, in
 A continuación se presentan los resultados detallados del perfilamiento organizados en las siguientes secciones:
 
 1. **Perfilamiento por Funcionalidad**: Análisis del consumo de recursos durante la interacción con cada módulo de la aplicación
-2. **Análisis de Corutinas**: Evaluación del comportamiento y eficiencia de las operaciones asíncronas implementadas mediante Kotlin Coroutines[Coroutines](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Perfilamiento#coroutines)
+2. [**Análisis de Corutinas**](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Perfilamiento#perfilamiento-de-coroutines): Evaluación del comportamiento y eficiencia de las operaciones asíncronas implementadas mediante Kotlin Coroutines[Coroutines](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Perfilamiento#perfilamiento-de-coroutines)
 
 
 ## Perfilamiento de Consumo de Recursos 
