@@ -10,4 +10,5 @@
 
 
 ### Diagrama de componentes
-![ComponentesFinal](https://github.com/user-attachments/assets/cb4b0f71-f13f-4fc7-ab71-0ef2581d78e0)
+
+![ComponentesFinal](https://github.com/user-attachments/assets/8208e47c-bfc1-4c9c-bf91-71b7c59f5f35)
