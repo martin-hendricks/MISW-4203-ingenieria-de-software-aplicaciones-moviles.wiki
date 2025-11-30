@@ -44,8 +44,27 @@
 
 Crear en dao corrutine guardando en la base de datos  la operación de inserción en la base de datos Room, que es una operación bloqueante que debe ejecutarse en un thread de IO.
 
+Queries de lectura → Dispatchers.Default (más eficiente para operaciones CPU-bound como parsear resultados)
+Queries de escritura → [Dispatchers.IO](http://dispatchers.io/) (mejor para operaciones I/O bloqueantes)
+
 <img width="720" height="382" alt="image" src="https://github.com/user-attachments/assets/966ac3d1-456d-4667-84b0-c7a976e90783" />
 
 ### Asociar álbum al artista
 
 <img width="720" height="366" alt="image" src="https://github.com/user-attachments/assets/0358f012-b3d8-47fc-bf26-84700ac5ceba" />
+
+<img width="720" height="394" alt="image" src="https://github.com/user-attachments/assets/6e7ca751-9259-4f07-bdbe-f2d96e924163" />
+
+# Conclusiones
+
+Se identifico el siguiente uso de los hilos y cuál aplicar según la necesidad.
+
+### `Dispatchers.Default`
+- **Uso**: Operaciones **CPU-intensive** (cálculos, procesamiento)
+- **Room lo usa para**: Queries de **lectura** (parseo de resultados)
+- **Thread pool**: Tamaño = número de CPU cores
+
+### `Dispatchers.IO`
+- **Uso**: Operaciones **I/O bloqueantes** (archivos, base de datos, red)
+- **Room lo usa para**: Queries de **escritura** (insert, update, delete)
+- **Thread pool**: Tamaño = 64+ threads
