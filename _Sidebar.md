@@ -73,7 +73,7 @@ Este archivo centraliza todos los entregables y artefactos del proyecto, organiz
     * [Perfilamiento de la app Iteración 3](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Perfilamiento)
     * [Implementación Corrutinas Iteración 3](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Corrutinas-Iteraci%C3%B3n-3)
     * [Implementación Cache Iteración 3](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Cache-iteraci%C3%B3n-3)
-    * [Estrategia de pruebas](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Estrategia-de-Pruebas)
+    * [Estrategia de pruebas](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Estrategia-de-Pruebas-Iteraci%C3%B3n-3)
     * [Pruebas de reconocimiento aleatorias y de exploración sistemática](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Pruebas-de-reconocimiento-aleatorias-y-de-exploraci%C3%B3n-sistem%C3%A1tica)
     * [Reporte de accesibilidad Iteración 3](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Reporte-de-accesibilidad)
     * [Casos de prueba en Espresso Iteración 3](https://github.com/martin-hendricks/MISW-4203-ingenieria-de-software-aplicaciones-moviles/wiki/Escenarios-de-Prueba-E2E)
