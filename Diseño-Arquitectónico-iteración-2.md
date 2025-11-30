@@ -2,16 +2,17 @@
 
 ## Diseño arquitectónico:
 ### Arquitectura utilizada: MVVM
-### Diagrama de clases
-![Clases](https://github.com/user-attachments/assets/70223039-b261-458e-a132-ed2627b6c925)
-
+### Diagrama de Clases
+![Clases](https://github.com/user-attachments/assets/4f30ca7c-9a0f-4002-b347-84567d0d6dad)
 
 ### Diagrama de paquetes
-![Paquetes_Iteracion_II](https://github.com/user-attachments/assets/baf03985-8268-4cd5-ab47-07ba1a6deb41)
+
+![Paquetes final](https://github.com/user-attachments/assets/991a6f84-6c86-4625-9750-ebb52bb369dd)
 
 
 ### Diagrama de componentes
-![Componentes](https://github.com/user-attachments/assets/4d5a28b3-f868-43d6-b3d0-749c81076f3d)
+
+![ComponentesFinal](https://github.com/user-attachments/assets/8208e47c-bfc1-4c9c-bf91-71b7c59f5f35)
 
 
 
